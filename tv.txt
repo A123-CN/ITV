@@ -1,5 +1,5 @@
 更新信息,#genre#
-2026:11:27/01:02:13,https://XXXXXXXXX.ddnsto.com:443/iptv_status_with_audio.mp4
+2026:11:28/01:01:55,https://XXXXXXXXX.ddnsto.com:443/iptv_status_with_audio.mp4
 
 央视频道,#genre#
 CCTV1,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000131
@@ -208,10 +208,10 @@ BRTV纪实科教,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJINGJS-HQ/
 甘肃卫视,http://183.222.15.202:4321/rtp/239.11.0.55:5140
 西藏卫视,http://183.222.15.202:4321/rtp/239.11.0.53:5140
 贵州卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.149:8076
-辽宁卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.210:8056
+辽宁卫视,http://111.193.227.77:23234/rtp/239.3.1.210:8056
 重庆卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.122:8160
 陕西卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.41:8140
-青海卫视,http://183.222.15.202:4321/rtp/239.11.0.56:5140
+青海卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.44:8184
 黑龙江卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.133:8016
 
 东南卫视,http://sphinger.f3322.net:11012/rtp/239.3.1.156:8148
@@ -334,13 +334,13 @@ BRTV纪实科教,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJINGJS-HQ/
 神龙架综合频道,http://221.234.48.152:19888/hls/snjt/snjt_live.m3u8
 
 影视频道,#genre#
-chc家庭影院,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000522
-chc家庭影院,http://38.75.136.137:98/gslb/dsdqpub/chcjt.m3u8?auth=testpub
-chc动作电影,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000523
-chc动作电影,http://38.75.136.137:98/gslb/dsdqpub/chcdz.m3u8?auth=testpub
-chc影迷电影,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000539
-chc影迷电影,http://38.75.136.137:98/gslb/dsdqpub/chchd.m3u8?auth=testpub
-chc华诚影视,http://120.76.248.139/live/bfgd/4200000289.m3u8
+CHC家庭影院,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000522
+CHC家庭影院,http://38.75.136.137:98/gslb/dsdqpub/CHCjt.m3u8?auth=testpub
+CHC动作电影,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000523
+CHC动作电影,http://38.75.136.137:98/gslb/dsdqpub/CHCdz.m3u8?auth=testpub
+CHC影迷电影,rtsp://111.48.34.138:1554/170000004112/99180001000000050000000000000539
+CHC影迷电影,http://38.75.136.137:98/gslb/dsdqpub/CHChd.m3u8?auth=testpub
+CHC华诚影视,http://120.76.248.139/live/bfgd/4200000289.m3u8
 重温经典,http://8.138.7.223/tv/cwjd.php
 重温经典,http://38.75.136.137:98/gslb/dsdqpub/cwjd.m3u8?auth=testpub
 重温经典,http://61.182.24.170:8080/live/xiangjiao-cwjd.m3u8
