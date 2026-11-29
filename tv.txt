@@ -1,5 +1,5 @@
 更新信息,#genre#
-2026:11:29/01:08:01,https://XXXXXXXXX.ddnsto.com:443/iptv_status_with_audio.mp4
+2026:11:30/01:05:07,https://XXXXXXXXX.ddnsto.com:443/iptv_status_with_audio.mp4
 
 央视频道,#genre#
 CCTV1,rtsp://111.48.34.138:1554/170000004112/00000001000000060000000000000131
@@ -63,7 +63,7 @@ CCTV17,http://lyayun.dedyn.io:61612/rtp/239.3.1.151:8144
 
 
 CCTV1,http://sphinger.f3322.net:11012/rtp/239.3.1.129:8008
-CCTV2,http://sphinger.f3322.net:11012/rtp/239.3.1.60:8084
+CCTV2,http://183.222.15.202:4321/rtp/239.11.0.108:5140
 CCTV3,http://sphinger.f3322.net:11012/rtp/239.3.1.172:8001
 CCTV4,http://sphinger.f3322.net:11012/rtp/239.3.1.105:8092
 CCTV5,http://sphinger.f3322.net:11012/rtp/239.3.1.173:8001
@@ -89,7 +89,7 @@ CCTV4,http://nas.sphinger.cn:11012/rtp/239.3.1.105:8092
 CCTV5,http://nas.sphinger.cn:11012/rtp/239.3.1.173:8001
 CCTV5+,http://nas.sphinger.cn:11012/rtp/239.3.1.130:8004
 CCTV6,http://nas.sphinger.cn:11012/rtp/239.3.1.174:8001
-CCTV7,http://nas.sphinger.cn:11012/rtp/239.3.1.61:8104
+CCTV7,http://183.222.15.202:4321/rtp/239.11.0.110:5140
 CCTV8,http://nas.sphinger.cn:11012/rtp/239.3.1.175:8001
 CCTV9,http://nas.sphinger.cn:11012/rtp/239.3.1.62:8112
 CCTV10,http://nas.sphinger.cn:11012/rtp/239.3.1.63:8116
@@ -210,7 +210,7 @@ BRTV纪实科教,http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_BEIJINGJS-HQ/
 贵州卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.149:8076
 辽宁卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.210:8056
 重庆卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.122:8160
-陕西卫视,http://111.193.227.77:23234/rtp/239.3.1.41:8140
+陕西卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.41:8140
 青海卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.44:8184
 黑龙江卫视,http://lyayun.dedyn.io:61612/rtp/239.3.1.133:8016
 
@@ -357,6 +357,7 @@ CHC华诚影视,http://120.76.248.139/live/bfgd/4200000289.m3u8
 金鹰卡通,http://183.222.15.202:4321/rtp/239.11.0.127:5140
 动漫秀场,http://111.48.34.138/000000001000PLTV/88888888/224/3221230621/1.m3u8
 华数少儿动画,http://111.193.227.77:23234/rtp/239.3.1.199:9000
+华数少儿动画,http://123.117.173.7:8118/rtp/239.3.1.199:9000
 华数动画,http://111.193.227.77:23234/rtp/239.3.1.80:4120
 
 
