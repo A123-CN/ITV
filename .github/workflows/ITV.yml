@@ -1,4 +1,4 @@
-name: Sync IPTV Source
+name: Sync ITV Source
 
 on:
   schedule:
