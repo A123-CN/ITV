@@ -61,6 +61,7 @@ parse_txt() {
       url=$2
       gsub(/^[ \t]+|[ \t]+$/, "", url)
       sub(/#.*/, "", url)
+      sub(/\?$/, "", url)
       gsub(/,/, "", name)
       print name "," url
     }
@@ -140,7 +141,8 @@ echo "=== 匹配模板频道 ==="
 awk -F',' 'NR==FNR{v[$0];next} ($2 in v){print}' \
   "$WORK/valid_urls.txt" "$WORK/all_pairs.txt" > "$WORK/valid_pairs.txt"
 
-sed 's/\r$//' "$TEMPLATE" | grep -v '^#' | grep -v '^$' | while IFS= read -r line; do
+# 读模板，逐频道找最佳匹配（兼容 GBK）
+iconv -f GBK -t UTF-8 -c "$TEMPLATE" | sed 's/\r$//' | grep -v '^#' | grep -v '^$' | while IFS= read -r line; do
   tpl_name=$(echo "$line" | cut -d',' -f1 | sed 's/^[[:space:]]*//;s/[[:space:]]*$//')
   [ -z "$tpl_name" ] && continue
   tpl_norm=$(normalize "$tpl_name")
@@ -174,30 +176,28 @@ done
 
 echo "匹配成功: $(wc -l < "$WORK/url_map.txt") 个频道"
 
-# ===== 4. 回写（未匹配删行）=====
+# ===== 4. 回写（未匹配删行，保持 GBK 编码）=====
 echo "=== 回写 $TEMPLATE ==="
-> "$TEMPLATE.new"
+iconv -f GBK -t UTF-8 -c "$TEMPLATE" > "$WORK/template_utf8.txt"
+> "$WORK/template_new_utf8.txt"
 
 while IFS= read -r line; do
-  # 注释/空行/分组行原样保留
   if echo "$line" | grep -qE '^[[:space:]]*(#|$)'; then
-    echo "$line" >> "$TEMPLATE.new"
+    echo "$line" >> "$WORK/template_new_utf8.txt"
     continue
   fi
   ch=$(echo "$line" | cut -d',' -f1 | sed 's/^[[:space:]]*//;s/[[:space:]]*$//')
   url=$(awk -F',' -v c="$ch" '$1==c{print $2; exit}' "$WORK/url_map.txt")
   if [ -n "$url" ]; then
-    echo "$ch,$url" >> "$TEMPLATE.new"
+    echo "$ch,$url" >> "$WORK/template_new_utf8.txt"
   fi
-  # 未匹配 -> 不写入（删行）
-done < "$TEMPLATE"
+done < "$WORK/template_utf8.txt"
 
-NEW_LINES=$(wc -l < "$TEMPLATE.new")
+NEW_LINES=$(wc -l < "$WORK/template_new_utf8.txt")
 if [ "$NEW_LINES" -lt "$MIN_LINES" ]; then
   echo "❌ 输出行数过少 ($NEW_LINES < $MIN_LINES)，放弃更新"
-  rm -f "$TEMPLATE.new"
   exit 1
 fi
 
-mv "$TEMPLATE.new" "$TEMPLATE"
-echo "✅ 完成，共 $NEW_LINES 行"
+iconv -f UTF-8 -t GBK -c "$WORK/template_new_utf8.txt" > "$TEMPLATE"
+echo "✅ 完成，共 $NEW_LINES 行，已保存并保持 GBK 编码"
