@@ -6,9 +6,12 @@ from concurrent.futures import ThreadPoolExecutor
 
 # 配置
 TEMPLATE = "iptv.txt"
+
 SOURCES = [
     "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u",
-    "https://www.9kds.com/tool/txt/files/yiwu369/ok.txt"
+    "https://www.9kds.com/tool/txt/files/yiwu369/ok.txt",
+    # 加入你的本地文件
+    "file:///github/workspace/my_sources.txt" 
 ]
 FFPROBE_TIMEOUT = 6
 MAX_WORKERS = 16
