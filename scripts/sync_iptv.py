@@ -37,14 +37,12 @@ def parse_source(url):
         with urllib.request.urlopen(req, timeout=15) as response:
             raw_data = response.read()
             
-        # 尝试解码
         try:
             text = raw_data.decode('utf-8')
         except UnicodeDecodeError:
             text = raw_data.decode('gbk', errors='ignore')
             
         if '#EXTM3U' in text or '#EXTINF' in text:
-            # 解析 M3U
             lines = text.splitlines()
             pending_name = None
             for line in lines:
@@ -57,7 +55,6 @@ def parse_source(url):
                         pairs.append((pending_name, line))
                     pending_name = None
         else:
-            # 解析 TXT
             for line in text.splitlines():
                 line = line.strip()
                 if not line or line.startswith('#'):
@@ -85,7 +82,6 @@ def main():
         return
 
     print(f"总计提取 {len(all_pairs)} 条记录，开始去重...")
-    # 提取唯一 URL 用于检测
     unique_urls = list(set([url for _, url in all_pairs]))
     print(f"去重后共有 {len(unique_urls)} 个待检测 URL")
 
@@ -99,7 +95,6 @@ def main():
                 
     print(f"检测完成，有效 URL 共 {len(valid_urls)} 个")
 
-    # 过滤出有效的 pair
     valid_pairs = [(name, url) for name, url in all_pairs if url in valid_urls]
 
     print("=== 3. 匹配模板频道 ===")
@@ -107,12 +102,12 @@ def main():
         print(f"找不到 {TEMPLATE}，退出。")
         return
 
-    # 读取模板 (兼容 GBK)
     with open(TEMPLATE, 'r', encoding='gbk', errors='ignore') as f:
         template_lines = f.read().splitlines()
 
     output_lines = []
     match_count = 0
+    used_urls = set() # 记录已经被使用的 URL，防止所有频道都指向同一个源
 
     for line in template_lines:
         line = line.strip()
@@ -128,30 +123,47 @@ def main():
         tpl_norm = normalize(tpl_name)
         
         best_url = None
-        # 寻找最佳匹配
+        
+        # 针对 CCTV 等频道进行精确匹配，避免 CCTV1 匹配到 CCTV10
         for src_name, src_url in valid_pairs:
+            if src_url in used_urls:
+                continue # 如果这个链接已经被前面的频道用了，跳过
+                
             src_norm = normalize(src_name)
-            if src_norm == tpl_norm or src_norm in tpl_norm or tpl_norm in src_norm:
+            
+            # 匹配逻辑优化：
+            # 1. 完全相等 (cctv1 == cctv1)
+            # 2. 互相包含，但必须有边界限制（比如 cctv1 可以匹配 cctv1综合，但绝不能匹配 cctv10）
+            is_match = False
+            if src_norm == tpl_norm:
+                is_match = True
+            elif tpl_norm in src_norm:
+                # 检查后面的字符是不是数字，防止 cctv1 匹配 cctv10
+                idx = src_norm.find(tpl_norm)
+                rest = src_norm[idx + len(tpl_norm):]
+                if not rest or not rest[0].isdigit():
+                    is_match = True
+            elif src_norm in tpl_norm:
+                is_match = True
+                
+            if is_match:
                 best_url = src_url
-                # 优先级：http > rtsp > https
                 if best_url.startswith('http://'):
-                    break
-                elif not best_url.startswith('https://'):
-                    pass # 继续找 http
+                    break # 优先选 http
                     
         if best_url:
+            used_urls.add(best_url)
             output_lines.append(f"{tpl_name},{best_url}")
             print(f"  ✅ {tpl_name} -> {best_url}")
             match_count += 1
         else:
-            print(f"  ⚠️ 未匹配，删除: {tpl_name}")
+            print(f"  ⚠️ 未匹配或缺少有效源，删除: {tpl_name}")
 
     print(f"=== 4. 回写模板 === (成功匹配 {match_count} 个)")
     if match_count < 5:
         print("匹配数量过少，放弃更新以保护原文件。")
         return
 
-    # 转回 GBK 保存
     with open(TEMPLATE, 'w', encoding='gbk', errors='ignore') as f:
         for line in output_lines:
             f.write(line + '\n')
