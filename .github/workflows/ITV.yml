@@ -30,8 +30,7 @@ jobs:
       - name: Run sync script
         run: |
           # 明确指明路径
-          chmod +x scripts/sync_iptv.sh
-          bash scripts/sync_iptv.sh
+          python3 scripts/sync_iptv.py
 
       - name: Commit and Push
         run: |
