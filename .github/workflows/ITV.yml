@@ -47,5 +47,5 @@ jobs:
           git commit -m "Update IPTV URLs - $(date '+%Y-%m-%d %H:%M:%S')"
           
           # 强制推送，避免 pull 时的未提交冲突报错
-          git push -f origin main
+          git push origin main
           echo "✅ 已成功推送到仓库"
