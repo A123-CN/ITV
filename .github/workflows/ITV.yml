@@ -2,7 +2,7 @@ name: Sync ITV Source
 
 on:
   schedule:
-    - cron: '0 13 * * *'  # UTC 13:00 = 北京时间 21:00
+    - cron: '0 13 * * *'
   workflow_dispatch:
 
 permissions:
@@ -29,8 +29,20 @@ jobs:
 
       - name: Run sync script
         run: |
-          chmod +x sync_iptv.sh
-          bash scripts/sync_iptv.sh
+          # 打印当前目录文件，方便排错
+          ls -la
+          
+          # 判断脚本在哪，自动修正路径
+          if [ -f "sync_iptv.sh" ]; then
+            chmod +x sync_iptv.sh
+            bash sync_iptv.sh
+          elif [ -f "scripts/sync_iptv.sh" ]; then
+            chmod +x scripts/sync_iptv.sh
+            bash scripts/sync_iptv.sh
+          else
+            echo "❌ 错误: 找不到 sync_iptv.sh 文件！请检查它是否在仓库根目录或 scripts 文件夹下。"
+            exit 1
+          fi
 
       - name: Commit and Push
         run: |
@@ -45,8 +57,5 @@ jobs:
           fi
           
           git commit -m "Update IPTV URLs - $(date '+%Y-%m-%d %H:%M:%S')"
-          
-          # 强制推送到远端，不需要 pull，不需要 rebase，绝不报错
           git push -f origin main
-          
           echo "✅ 已成功推送到仓库"
