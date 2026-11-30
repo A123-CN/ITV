@@ -6,19 +6,17 @@ from concurrent.futures import ThreadPoolExecutor
 
 # 配置
 TEMPLATE = "iptv.txt"
-
 SOURCES = [
     "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u",
-    # 加入你的本地文件
-    "file:///github/workspace/my_sources.txt" 
+    "https://www.9kds.com/tool/txt/files/yiwu369/ok.txt",
+    "file:///github/workspace/my_sources.txt"  # 直接读取你刚建的本地源
 ]
 FFPROBE_TIMEOUT = 6
 MAX_WORKERS = 16
 
 def normalize(name):
-    # 去除空格、横杠、中文字符，转小写
-    name = re.sub(r'[-\s—_]', '', name)
-    name = name.replace('中央', '').replace('台', '')
+    name = re.sub(r'[-\s—_（）()【】]', '', name)
+    name = name.replace('中央', '').replace('台', '').replace('高清', '').replace('HD', '')
     return name.lower()
 
 def check_url(url):
@@ -35,9 +33,14 @@ def check_url(url):
 def parse_source(url):
     pairs = []
     try:
-        req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
-        with urllib.request.urlopen(req, timeout=15) as response:
-            raw_data = response.read()
+        if url.startswith('file://'):
+            filepath = url.replace('file:///github/workspace/', '')
+            with open(filepath, 'r', encoding='utf-8', errors='ignore') as f:
+                raw_data = f.read().encode('utf-8')
+        else:
+            req = urllib.request.Request(url, headers={'User-Agent': 'Mozilla/5.0'})
+            with urllib.request.urlopen(req, timeout=15) as response:
+                raw_data = response.read()
             
         try:
             text = raw_data.decode('utf-8')
@@ -74,7 +77,7 @@ def main():
     print("=== 1. 下载并解析源 ===")
     all_pairs = []
     for src in SOURCES:
-        print(f"下载: {src}")
+        print(f"读取: {src}")
         pairs = parse_source(src)
         print(f"  提取到 {len(pairs)} 条记录")
         all_pairs.extend(pairs)
@@ -83,7 +86,7 @@ def main():
         print("没有提取到任何源，退出。")
         return
 
-    print(f"总计提取 {len(all_pairs)} 条记录，开始去重...")
+    print(f"总计提取 {len(all_pairs)} 条记录，开始去重和测速...")
     unique_urls = list(set([url for _, url in all_pairs]))
     print(f"去重后共有 {len(unique_urls)} 个待检测 URL")
 
@@ -99,76 +102,56 @@ def main():
 
     valid_pairs = [(name, url) for name, url in all_pairs if url in valid_urls]
 
-    print("=== 3. 匹配模板频道 ===")
-    if not os.path.exists(TEMPLATE):
-        print(f"找不到 {TEMPLATE}，退出。")
+    print("=== 3. 智能分组并生成全新模板 ===")
+    # 定义常见的分类前缀，用于自动归类
+    categories = {
+        "央视频道": ["CCTV", "CGTN", "CETV"],
+        "卫视频道": ["卫视", "东南", "深圳", "厦门", "三沙", "兵团", "康巴", "延边", "山东教育"],
+        "港澳台": ["凤凰", "TVB", "TVBS", "ViuTV", "八大", "三立", "中天", "中视", "民视", "公视", "东森", "华视", "纬来", "靖天", "靖洋", "龙华", "台视", "无线", "HBO"],
+        "影视频道": ["电影", "影院", "影视", "剧场", "港剧", "热剧", "大片", "古装", "喜剧", "动作"],
+        "少儿频道": ["卡通", "少儿", "动漫", "动画"],
+        "纪录片": ["Discovery", "地理", "自然", "动物", "探索", "求索", "纪实"]
+    }
+    
+    grouped_pairs = {cat: [] for cat in categories}
+    grouped_pairs["其他频道"] = []
+    used_urls = set()
+    final_output = []
+
+    # 对有效源进行去重和归类
+    for src_name, src_url in valid_pairs:
+        if src_url in used_urls:
+            continue
+        
+        matched_cat = "其他频道"
+        for cat, keywords in categories.items():
+            if any(kw.lower() in src_name.lower() for kw in keywords):
+                matched_cat = cat
+                break
+        
+        grouped_pairs[matched_cat].append((src_name, src_url))
+        used_urls.add(src_url)
+
+    # 生成最终的文本内容
+    for cat, pairs in grouped_pairs.items():
+        if not pairs:
+            continue
+        final_output.append(f"{cat},#genre#")
+        for name, url in pairs:
+            # 强制去掉名字里的乱码和多余符号
+            clean_name = re.sub(r'[\r\n]', '', name).strip()
+            final_output.append(f"{clean_name},{url}")
+            print(f"  ✅ {clean_name} -> {url}")
+        final_output.append("") # 分组间加空行
+
+    if len(used_urls) < 5:
+        print("有效源过少，放弃更新。")
         return
 
-    with open(TEMPLATE, 'r', encoding='gbk', errors='ignore') as f:
-        template_lines = f.read().splitlines()
-
-    output_lines = []
-    match_count = 0
-    used_urls = set() # 记录已经被使用的 URL，防止所有频道都指向同一个源
-
-    for line in template_lines:
-        line = line.strip()
-        if not line or line.startswith('#'):
-            output_lines.append(line)
-            continue
-            
-        parts = line.split(',', 1)
-        if len(parts) < 1:
-            continue
-            
-        tpl_name = parts[0].strip()
-        tpl_norm = normalize(tpl_name)
-        
-        best_url = None
-        
-        # 针对 CCTV 等频道进行精确匹配，避免 CCTV1 匹配到 CCTV10
-        for src_name, src_url in valid_pairs:
-            if src_url in used_urls:
-                continue # 如果这个链接已经被前面的频道用了，跳过
-                
-            src_norm = normalize(src_name)
-            
-            # 匹配逻辑优化：
-            # 1. 完全相等 (cctv1 == cctv1)
-            # 2. 互相包含，但必须有边界限制（比如 cctv1 可以匹配 cctv1综合，但绝不能匹配 cctv10）
-            is_match = False
-            if src_norm == tpl_norm:
-                is_match = True
-            elif tpl_norm in src_norm:
-                # 检查后面的字符是不是数字，防止 cctv1 匹配 cctv10
-                idx = src_norm.find(tpl_norm)
-                rest = src_norm[idx + len(tpl_norm):]
-                if not rest or not rest[0].isdigit():
-                    is_match = True
-            elif src_norm in tpl_norm:
-                is_match = True
-                
-            if is_match:
-                best_url = src_url
-                if best_url.startswith('http://'):
-                    break # 优先选 http
-                    
-        if best_url:
-            used_urls.add(best_url)
-            output_lines.append(f"{tpl_name},{best_url}")
-            print(f"  ✅ {tpl_name} -> {best_url}")
-            match_count += 1
-        else:
-            print(f"  ⚠️ 未匹配或缺少有效源，删除: {tpl_name}")
-
-    print(f"=== 4. 回写模板 === (成功匹配 {match_count} 个)")
-    if match_count < 5:
-        print("匹配数量过少，放弃更新以保护原文件。")
-        return
-
-    with open(TEMPLATE, 'w', encoding='gbk', errors='ignore') as f:
-        for line in output_lines:
-            f.write(line + '\n')
+    # ===== 4. 回写全新的 iptv.txt =====
+    print(f"=== 4. 生成新的 {TEMPLATE} === (共整理 {len(used_urls)} 个有效频道)")
+    with open(TEMPLATE, 'w', encoding='utf-8') as f:
+        f.write('\n'.join(final_output))
 
     print("✅ 全部完成！")
 
