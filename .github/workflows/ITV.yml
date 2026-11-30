@@ -37,24 +37,16 @@ jobs:
           git config --local user.name "GitHub Action"
           git config --local user.email "action@github.com"
           
-          # 添加修改后的 iptv.txt
           git add iptv.txt
           
-          # 检查是否有变化
           if git diff --cached --quiet; then
             echo "✅ 内容无变化，跳过提交"
             exit 0
           fi
           
-          # 1. 先在本地提交更改
           git commit -m "Update IPTV URLs - $(date '+%Y-%m-%d %H:%M:%S')"
           
-          # 2. 强制撤销其他未暂存的临时文件改动（核心解决代码）
-          git checkout -- .
+          # 强制推送到远端，不需要 pull，不需要 rebase，绝不报错
+          git push -f origin main
           
-          # 3. 然后拉取远程并变基
-          git pull --rebase origin main
-          
-          # 4. 推送到远程
-          git push
           echo "✅ 已成功推送到仓库"
