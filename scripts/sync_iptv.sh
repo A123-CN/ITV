@@ -90,7 +90,6 @@ check_url() {
 echo "=== 下载源 ==="
 SOURCES=(
   "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u"
-  "https://www.9kds.com/tool/txt/files/yiwu369/ok.txt"
 )
 
 > "$WORK/all_pairs.txt"
