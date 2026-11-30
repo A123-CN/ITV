@@ -1,3 +1,32 @@
+name: Sync ITV Source
+
+on:
+  schedule:
+    - cron: '0 13 * * *'  # UTC 13:00 = 北京时间 21:00
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-iptv
+  cancel-in-progress: true
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: true
+
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+
       - name: Run sync script
         run: |
           # 明确指明路径
@@ -18,6 +47,6 @@
           
           git commit -m "Update IPTV URLs - $(date '+%Y-%m-%d %H:%M:%S')"
           
-          # 强制推送，避免 pull 时的未提交冲突报错（主分支是 master 的话请把 main 换成 master）
+          # 强制推送，避免 pull 时的未提交冲突报错
           git push -f origin main
           echo "✅ 已成功推送到仓库"
