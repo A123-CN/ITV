@@ -2,7 +2,7 @@ name: Sync ITV Source
 
 on:
   schedule:
-    - cron: '0 13 * * *'
+    - cron: '0 13 * * *'  # UTC 13:00 = 北京时间 21:00
   workflow_dispatch:
 
 permissions:
@@ -17,7 +17,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
         with:
           persist-credentials: true
 
@@ -28,18 +29,29 @@ jobs:
 
       - name: Run sync script
         run: |
-          chmod +x scripts/sync_iptv.sh
-          bash scripts/sync_iptv.sh
+          chmod +x sync_iptv.sh
+          bash sync_iptv.sh
 
       - name: Commit and Push
         run: |
           git config --local user.name "GitHub Action"
           git config --local user.email "action@github.com"
+          
+          # 添加修改后的 iptv.txt
           git add iptv.txt
+          
+          # 检查是否有变化
           if git diff --cached --quiet; then
-            echo "✅ 无变化，跳过提交"
+            echo "✅ 内容无变化，跳过提交"
             exit 0
           fi
+          
+          # 1. 先在本地提交更改
           git commit -m "Update IPTV URLs - $(date '+%Y-%m-%d %H:%M:%S')"
-          git pull --rebase
+          
+          # 2. 然后拉取远程并变基（确保本地提交在工作区是干净的）
+          git pull --rebase origin main
+          
+          # 3. 推送到远程
           git push
+          echo "✅ 已成功推送到仓库"
