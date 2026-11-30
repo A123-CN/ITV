@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-set -euo pipefail
+set -uo pipefail
 
 # ===== 配置 =====
 TEMPLATE="iptv.txt"
@@ -14,6 +14,7 @@ normalize() {
   echo "$1" | sed 's/[[:space:]]//g' | sed 's/-//g' | tr 'A-Z' 'a-z'
 }
 
+# 检测文件格式
 detect_format() {
   local f="$1"
   if head -c 200 "$f" | grep -qi '#EXTM3U\|#EXTINF'; then
@@ -23,10 +24,20 @@ detect_format() {
   fi
 }
 
+# 自动识别编码并转换为 UTF-8
+convert_to_utf8() {
+  local f="$1"
+  if iconv -f UTF-8 -t UTF-8 "$f" >/dev/null 2>&1; then
+    cat "$f" # 本身就是 UTF-8
+  else
+    iconv -f GBK -t UTF-8 -c "$f" 2>/dev/null || cat "$f" # 强制转 UTF-8
+  fi
+}
+
 # m3u -> "频道名,URL"
 parse_m3u() {
   local f="$1"
-  awk '
+  convert_to_utf8 "$f" | awk '
     /^#EXTINF/ {
       name=$0
       sub(/^#EXTINF[^,]*,/, "", name)
@@ -47,13 +58,13 @@ parse_m3u() {
       }
       pending=""
     }
-  ' "$f"
+  '
 }
 
 # txt -> "频道名,URL"
 parse_txt() {
   local f="$1"
-  sed 's/\r$//' "$f" | awk -F',' '
+  convert_to_utf8 "$f" | sed 's/\r$//' | awk -F',' '
     /^[[:space:]]*#/ { next }
     NF>=2 && $2 ~ /^(https?|rtsp|rtmp):\/\// {
       name=$1
@@ -90,6 +101,7 @@ check_url() {
 echo "=== 下载源 ==="
 SOURCES=(
   "https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/live.m3u"
+  "https://www.9kds.com/tool/txt/files/yiwu369/ok.txt"
 )
 
 > "$WORK/all_pairs.txt"
@@ -124,7 +136,6 @@ export FFPROBE_TIMEOUT
 cut -d',' -f2- "$WORK/all_pairs.txt" | sort -u > "$WORK/unique_urls.txt"
 > "$WORK/valid_urls.txt"
 
-# 屏蔽警告，加上 2>/dev/null 防止 xargs 报错中断脚本
 cat "$WORK/unique_urls.txt" | \
   xargs -P "$PARALLEL" -I{} bash -c '
     url="$1"
@@ -141,7 +152,7 @@ echo "=== 匹配模板频道 ==="
 awk -F',' 'NR==FNR{v[$0];next} ($2 in v){print}' \
   "$WORK/valid_urls.txt" "$WORK/all_pairs.txt" > "$WORK/valid_pairs.txt"
 
-# 读模板，逐频道找最佳匹配（兼容 GBK）
+# 读模板，逐频道找最佳匹配（模板本身是 GBK，先转成 UTF-8 读取）
 iconv -f GBK -t UTF-8 -c "$TEMPLATE" | sed 's/\r$//' | grep -v '^#' | grep -v '^$' | while IFS= read -r line; do
   tpl_name=$(echo "$line" | cut -d',' -f1 | sed 's/^[[:space:]]*//;s/[[:space:]]*$//')
   [ -z "$tpl_name" ] && continue
@@ -188,7 +199,7 @@ echo "匹配成功: $(wc -l < "$WORK/url_map.txt") 个频道"
 
 # ===== 4. 回写（未匹配删行，保持 GBK 编码）=====
 echo "=== 回写 $TEMPLATE ==="
-iconv -f GBK -t UTF-8 -c "$TEMPLATE" > "$WORK/template_utf8.txt"
+iconv -f GBK -t UTF-8 -c "$TEMPLATE" > "$WORK/template_utf8.txt" || true
 > "$WORK/template_new_utf8.txt"
 
 while IFS= read -r line; do
@@ -209,5 +220,5 @@ if [ "$NEW_LINES" -lt "$MIN_LINES" ]; then
   exit 1
 fi
 
-iconv -f UTF-8 -t GBK -c "$WORK/template_new_utf8.txt" > "$TEMPLATE"
+iconv -f UTF-8 -t GBK -c "$WORK/template_new_utf8.txt" > "$TEMPLATE" || true
 echo "✅ 完成，共 $NEW_LINES 行，已保存并保持 GBK 编码"
