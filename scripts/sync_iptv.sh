@@ -125,11 +125,12 @@ export FFPROBE_TIMEOUT
 cut -d',' -f2- "$WORK/all_pairs.txt" | sort -u > "$WORK/unique_urls.txt"
 > "$WORK/valid_urls.txt"
 
+# 屏蔽警告，加上 2>/dev/null 防止 xargs 报错中断脚本
 cat "$WORK/unique_urls.txt" | \
   xargs -P "$PARALLEL" -I{} bash -c '
     url="$1"
     if check_url "$url"; then echo "$url"; fi
-  ' _ {} >> "$WORK/valid_urls.txt" || true
+  ' _ {} 2>/dev/null >> "$WORK/valid_urls.txt" || true
 
 VALID_CNT=$(wc -l < "$WORK/valid_urls.txt")
 echo "有效 URL: $VALID_CNT / $(wc -l < "$WORK/unique_urls.txt")"
@@ -147,13 +148,23 @@ iconv -f GBK -t UTF-8 -c "$TEMPLATE" | sed 's/\r$//' | grep -v '^#' | grep -v '^
   [ -z "$tpl_name" ] && continue
   tpl_norm=$(normalize "$tpl_name")
 
+  # 升级版的模糊匹配：双向包含
   match=$(awk -F',' -v tn="$tpl_norm" '
-    function norm(s,  r){ r=s; gsub(/[[:space:]]/,"",r); gsub(/-/,"",r); r=tolower(r); return r }
+    function norm(s,  r){ 
+      r=s
+      gsub(/[[:space:]]|-|—|_/,"",r)
+      gsub(/中央/,"",r)
+      gsub(/台/,"",r)
+      r=tolower(r)
+      return r 
+    }
     {
       sn=norm($1)
       hit=0
       if (sn==tn) hit=1
-      else if (index(sn,tn)==1 && (length(sn)==length(tn) || substr(sn,length(tn)+1,1) !~ /[0-9]/)) hit=1
+      else if (index(sn,tn)>0) hit=1
+      else if (index(tn,sn)>0) hit=1
+      
       if (hit) {
         url=$2
         p=99
