@@ -49,9 +49,12 @@ jobs:
           # 1. 先在本地提交更改
           git commit -m "Update IPTV URLs - $(date '+%Y-%m-%d %H:%M:%S')"
           
-          # 2. 然后拉取远程并变基（确保本地提交在工作区是干净的）
+          # 2. 强制撤销其他未暂存的临时文件改动（核心解决代码）
+          git checkout -- .
+          
+          # 3. 然后拉取远程并变基
           git pull --rebase origin main
           
-          # 3. 推送到远程
+          # 4. 推送到远程
           git push
           echo "✅ 已成功推送到仓库"
