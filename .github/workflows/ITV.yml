@@ -30,7 +30,7 @@ jobs:
       - name: Run sync script
         run: |
           chmod +x sync_iptv.sh
-          bash sync_iptv.sh
+          bash scripts/sync_iptv.sh
 
       - name: Commit and Push
         run: |
