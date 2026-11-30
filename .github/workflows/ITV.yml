@@ -1,48 +1,8 @@
-name: Sync ITV Source
-
-on:
-  schedule:
-    - cron: '0 13 * * *'
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-concurrency:
-  group: sync-iptv
-  cancel-in-progress: true
-
-jobs:
-  sync:
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-        with:
-          persist-credentials: true
-
-      - name: Install ffmpeg
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
-
       - name: Run sync script
         run: |
-          # 打印当前目录文件，方便排错
-          ls -la
-          
-          # 判断脚本在哪，自动修正路径
-          if [ -f "sync_iptv.sh" ]; then
-            chmod +x sync_iptv.sh
-            bash sync_iptv.sh
-          elif [ -f "scripts/sync_iptv.sh" ]; then
-            chmod +x scripts/sync_iptv.sh
-            bash scripts/sync_iptv.sh
-          else
-            echo "❌ 错误: 找不到 sync_iptv.sh 文件！请检查它是否在仓库根目录或 scripts 文件夹下。"
-            exit 1
-          fi
+          # 明确指明路径
+          chmod +x scripts/sync_iptv.sh
+          bash scripts/sync_iptv.sh
 
       - name: Commit and Push
         run: |
@@ -57,5 +17,7 @@ jobs:
           fi
           
           git commit -m "Update IPTV URLs - $(date '+%Y-%m-%d %H:%M:%S')"
+          
+          # 强制推送，避免 pull 时的未提交冲突报错（主分支是 master 的话请把 main 换成 master）
           git push -f origin main
           echo "✅ 已成功推送到仓库"
