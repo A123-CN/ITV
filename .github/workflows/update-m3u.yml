@@ -1,0 +1,48 @@
+name: 每日更新直播源
+on:
+  schedule:
+    # 每天 UTC 15:00 运行（北京时间晚上 23:00）
+    - cron: '0 15 * * *'
+  workflow_dispatch:  # 允许手动点击运行
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      
+      - name: 运行脚本生成直链 M3U
+        run: python fj_iptv.py m3u tv.m3u --direct
+      
+      - name: 转换为 TXT 极简格式
+        run: |
+          python -c "
+          import os
+          if os.path.exists('tv.m3u'):
+              with open('tv.m3u', 'r', encoding='utf-8') as f:
+                  lines = f.readlines()
+              out = []
+              for i in range(len(lines)):
+                  if lines[i].startswith('#EXTINF'):
+                      name = lines[i].split(',')[-1].strip()
+                      if i+1 < len(lines):
+                          out.append(f'{name},{lines[i+1].strip()}')
+              with open('tv.txt', 'w', encoding='utf-8') as f:
+                  f.write('\n'.join(out) + '\n')
+              print('已生成 tv.txt')
+          "
+
+      - name: 提交回仓库
+        run: |
+          git config user.name "GitHub Actions"
+          git config user.email "actions@github.com"
+          git add tv.m3u tv.txt
+          git diff --cached --quiet || git commit -m "自动更新直播源 $(date +'%Y-%m-%d')"
+          git push
