@@ -19,14 +19,16 @@ jobs:
           python-version: '3.13'
       
       - name: 运行脚本生成直链 M3U
-        run: python fj_iptv.py m3u tv.m3u --direct
+        # 生成 iptv_list.m3u
+        run: python fj_iptv.py m3u iptv_list.m3u --direct
       
       - name: 转换为 TXT 极简格式
         run: |
           python -c "
           import os
-          if os.path.exists('tv.m3u'):
-              with open('tv.m3u', 'r', encoding='utf-8') as f:
+          # 读取 iptv_list.m3u，写成 iptv_list.txt
+          if os.path.exists('iptv_list.m3u'):
+              with open('iptv_list.m3u', 'r', encoding='utf-8') as f:
                   lines = f.readlines()
               out = []
               for i in range(len(lines)):
@@ -34,15 +36,16 @@ jobs:
                       name = lines[i].split(',')[-1].strip()
                       if i+1 < len(lines):
                           out.append(f'{name},{lines[i+1].strip()}')
-              with open('tv.txt', 'w', encoding='utf-8') as f:
+              with open('iptv_list.txt', 'w', encoding='utf-8') as f:
                   f.write('\n'.join(out) + '\n')
-              print('已生成 tv.txt')
+              print('已生成 iptv_list.txt')
           "
 
       - name: 提交回仓库
         run: |
           git config user.name "GitHub Actions"
           git config user.email "actions@github.com"
-          git add tv.m3u tv.txt
+          # 提交这两个新文件
+          git add iptv_list.m3u iptv_list.txt
           git diff --cached --quiet || git commit -m "自动更新直播源 $(date +'%Y-%m-%d')"
           git push
