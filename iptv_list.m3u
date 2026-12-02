@@ -1,114 +1,114 @@
 #EXTM3U
 #EXTINF:-1 tvg-id="tv.11" tvg-name="广东体育" group-title="綜合",广东体育
-https://t62.iptv200.com:8443/live/gdty.flv?sign=1796099546-3b0a6184ce67a49c2160fc2ba7bf051a
+https://t40.iptv200.com:8443/live/gdty.flv?sign=1796215929-717242dbce7d64c9796603a52face8ff
 #EXTINF:-1 tvg-id="tv.9" tvg-name="广东珠江频道" group-title="綜合",广东珠江频道
-https://t62.iptv200.com:8443/live/gdzj.flv?sign=1796099546-535644cfb922d5c23517ec7cc970203f
-#EXTINF:-1 tvg-id="tv.1" tvg-name="CCTV1综合" group-title="綜合",CCTV1综合
-https://t2.iptv200.com:8443/live/cctv1.flv?sign=1796099546-f1735d4b4082797e303b3d75cc800d8a
-#EXTINF:-1 tvg-id="tv.7" tvg-name="CCTV13新闻" group-title="綜合",CCTV13新闻
-https://t11.iptv200.com:8443/live/cctv13.flv?sign=1796099546-65355ca90b1986e09c469db5aa99f61a
-#EXTINF:-1 tvg-id="tv.5" tvg-name="CCTV5+体育赛事" group-title="綜合",CCTV5+体育赛事
-https://t30.iptv200.com:8443/live/cctv5p.flv?sign=1796099547-805815b34075dbec179133834678f792
-#EXTINF:-1 tvg-id="tv.3" tvg-name="CCTV5体育" group-title="綜合",CCTV5体育
-https://t1.iptv200.com:8443/live/cctv5.flv?sign=1796099547-3c92dcb8a3b813fe4cddc68923b683c6
+https://t23.iptv200.com:8443/live/gdzj.flv?sign=1796215929-88c329b7ad0c3184d05b2ad8a0423392
 #EXTINF:-1 tvg-id="tv.20" tvg-name="凤凰卫视中文台" group-title="綜合",凤凰卫视中文台
-https://t24.iptv200.com:8443/live/fhzw.flv?sign=1796099547-c493c4c9605b6bbc1cd05193a7b61f84
-#EXTINF:-1 tvg-id="tv.21" tvg-name="凤凰卫视资讯台" group-title="綜合",凤凰卫视资讯台
-https://t46.iptv200.com:8443/live/fhzx.flv?sign=1796099547-5488776ec5589292c1a4bf830005c71c
+https://t1.iptv200.com:8443/live/fhzw.flv?sign=1796215930-6c610072fe4c460c77f1a5c598156c28
+#EXTINF:-1 tvg-id="tv.7" tvg-name="CCTV13新闻" group-title="綜合",CCTV13新闻
+https://t40.iptv200.com:8443/live/cctv13.flv?sign=1796215930-8ca82e1f7376d8adb044fef6f20d0eae
+#EXTINF:-1 tvg-id="tv.3" tvg-name="CCTV5体育" group-title="綜合",CCTV5体育
+https://t45.iptv200.com:8443/live/cctv5.flv?sign=1796215930-c8c68b439f0b1d04726e6f0b0754c84d
+#EXTINF:-1 tvg-id="tv.1" tvg-name="CCTV1综合" group-title="綜合",CCTV1综合
+https://t1.iptv200.com:8443/live/cctv1.flv?sign=1796215930-fffad43caa890bb2bc426b1c55af4150
+#EXTINF:-1 tvg-id="tv.5" tvg-name="CCTV5+体育赛事" group-title="綜合",CCTV5+体育赛事
+https://t66.iptv200.com:8443/live/cctv5p.flv?sign=1796215930-fca9b746409a6c52a89e528861bf4d1c
 #EXTINF:-1 tvg-id="tv.22" tvg-name="凤凰卫视香港台" group-title="綜合",凤凰卫视香港台
-https://t44.iptv200.com:8443/live/fhxg.flv?sign=1796099547-ff4e82ef0b1793efae83918c15441c61
-#EXTINF:-1 tvg-id="tv.28" tvg-name="华丽翡翠台" group-title="綜合",华丽翡翠台
-https://t41.iptv200.com:8443/live/jade2.flv?sign=1796099547-a0284c770f39d27537fcdd44eabef2e1
+https://t1.iptv200.com:8443/live/fhxg.flv?sign=1796215930-8c94299baa43c6aab27cbbec154f25b0
+#EXTINF:-1 tvg-id="tv.21" tvg-name="凤凰卫视资讯台" group-title="綜合",凤凰卫视资讯台
+https://t62.iptv200.com:8443/live/fhzx.flv?sign=1796215930-1ecfeb45049bb12f150761549b945054
 #EXTINF:-1 tvg-id="tv.17" tvg-name="湖南卫视" group-title="綜合",湖南卫视
-https://t2.iptv200.com:8443/live/hunws.flv?sign=1796099548-9312cebb94c9174faa941d226cd6ea0b
+https://t2.iptv200.com:8443/live/hunws.flv?sign=1796215930-dd5a1865a4bfe814e26e65062344194a
+#EXTINF:-1 tvg-id="tv.28" tvg-name="华丽翡翠台" group-title="綜合",华丽翡翠台
+https://t2.iptv200.com:8443/live/jade2.flv?sign=1796215931-b38d1514f46798625ebd7e39b8d45bcc
 #EXTINF:-1 tvg-id="tv.27" tvg-name="TVB明珠台" group-title="綜合",TVB明珠台
-https://t11.iptv200.com:8443/live/tvbp.flv?sign=1796099548-6ceabf5806e7ae10e53d4243a8033bfd
+https://t3.iptv200.com:8443/live/tvbp.flv?sign=1796215931-28c834d12e12839597d910d4f1cbc90c
 #EXTINF:-1 tvg-id="tv.26" tvg-name="TVB Plus" group-title="綜合",TVB Plus
-https://t46.iptv200.com:8443/live/j2.flv?sign=1796099548-6106cb28a9ce6c483820202f6e0ca108
+https://t40.iptv200.com:8443/live/j2.flv?sign=1796215931-672db569f9457f825a9df181882b748b
 #EXTINF:-1 tvg-id="tv.25" tvg-name="TVB无线新闻台" group-title="綜合",TVB无线新闻台
-https://t14.iptv200.com:8443/live/inews.flv?sign=1796099548-448212ae82f97766f2878fc76b2f2d0c
-#EXTINF:-1 tvg-id="tv.30" tvg-name="香港有线18台" group-title="綜合",香港有线18台
-https://t1.iptv200.com:8443/live/hk603.flv?sign=1796099548-03e80f3cf0736c37ba461ac795198338
+https://t45.iptv200.com:8443/live/inews.flv?sign=1796215931-a10892f8cd37cc336395f5e7fcc1f731
 #EXTINF:-1 tvg-id="tv.24" tvg-name="TVB翡翠台" group-title="綜合",TVB翡翠台
-https://t14.iptv200.com:8443/live/tvbfc.flv?sign=1796099549-c2d15e719b548a792ae6af5f634130b6
-#EXTINF:-1 tvg-id="tv.31" tvg-name="香港有线18台(备)" group-title="綜合",香港有线18台(备)
-https://t46.iptv200.com:8443/live/hk021.flv?sign=1796099549-0742233366407516595797cc04915f98
-#EXTINF:-1 tvg-id="tv.37" tvg-name="NOW财经台" group-title="綜合",NOW财经台
-https://t3.iptv200.com:8443/live/nowcj.flv?sign=1796099549-8f310b05a2de7ab620a0fb807ac4c73f
-#EXTINF:-1 tvg-id="tv.36" tvg-name="NOW新闻台" group-title="綜合",NOW新闻台
-https://t1.iptv200.com:8443/live/nowxw.flv?sign=1796099549-971836941b7967fc2d5151cbc18d41ac
+https://t41.iptv200.com:8443/live/tvbfc.flv?sign=1796215931-7fbcb95a49f48755165680f4c4a04f6f
 #EXTINF:-1 tvg-id="tv.29" tvg-name="香港有线新闻台" group-title="綜合",香港有线新闻台
-https://t10.iptv200.com:8443/live/hoy78.flv?sign=1796099549-f32c96331c86e9cf175c1a77418a537e
-#EXTINF:-1 tvg-id="tv.41" tvg-name="HOY国际财经台" group-title="綜合",HOY国际财经台
-https://t1.iptv200.com:8443/live/hoy76.flv?sign=1796099549-d78784e967d0efe42620f7832bf610b0
-#EXTINF:-1 tvg-id="tv.39" tvg-name="ViuTV6" group-title="綜合",ViuTV6
-https://t41.iptv200.com:8443/live/viutv6.flv?sign=1796099549-1ce358c3d8322e300e5ad8d74ac2ff0c
-#EXTINF:-1 tvg-id="tv.45" tvg-name="港台电视31" group-title="綜合",港台电视31
-https://t2.iptv200.com:8443/live/rthk31.flv?sign=1796099549-2b75de3490752b9194b6ef869b1d4f5b
-#EXTINF:-1 tvg-id="tv.42" tvg-name="HOY资讯台" group-title="綜合",HOY资讯台
-https://t44.iptv200.com:8443/live/hoy78.flv?sign=1796099550-5349c110a8588d86be4bbb1480e36d75
+https://t14.iptv200.com:8443/live/hoy78.flv?sign=1796215931-f6a67f991fa9d1ebe67b8611646385ce
+#EXTINF:-1 tvg-id="tv.30" tvg-name="香港有线18台" group-title="綜合",香港有线18台
+https://t23.iptv200.com:8443/live/hk603.flv?sign=1796215931-afac902b17396a8ea8c2a77f0d240fc5
+#EXTINF:-1 tvg-id="tv.31" tvg-name="香港有线18台(备)" group-title="綜合",香港有线18台(备)
+https://t45.iptv200.com:8443/live/hk021.flv?sign=1796215931-9c9f706dbaf3c84c13e87dddb03dca49
+#EXTINF:-1 tvg-id="tv.37" tvg-name="NOW财经台" group-title="綜合",NOW财经台
+https://t2.iptv200.com:8443/live/nowcj.flv?sign=1796215932-dc82da70bc57a434f1c9c282e74a04a3
+#EXTINF:-1 tvg-id="tv.36" tvg-name="NOW新闻台" group-title="綜合",NOW新闻台
+https://t2.iptv200.com:8443/live/nowxw.flv?sign=1796215932-01b9531bbc3b4734cfe3ae44b59eed3b
 #EXTINF:-1 tvg-id="tv.38" tvg-name="ViuTV" group-title="綜合",ViuTV
-https://t1.iptv200.com:8443/live/viutv.flv?sign=1796099550-ffc10b4bc21deeae3dbd9a6bbafb462a
-#EXTINF:-1 tvg-id="tv.49" tvg-name="中天新闻台" group-title="綜合",中天新闻台
-https://t62.iptv200.com:8443/live/ztxw.flv?sign=1796099550-b9ad1048688da94d174750c9abac1958
-#EXTINF:-1 tvg-id="tv.50" tvg-name="东森新闻台" group-title="綜合",东森新闻台
-https://t2.iptv200.com:8443/live/dsxw.flv?sign=1796099550-f6073b583123ec5c46fcc2ce7e7bd344
-#EXTINF:-1 tvg-id="tv.51" tvg-name="东森财经新闻台" group-title="綜合",东森财经新闻台
-https://t1.iptv200.com:8443/live/dscjxw.flv?sign=1796099550-84edaa999e934e927358a90a218e8289
-#EXTINF:-1 tvg-id="tv.43" tvg-name="HOY TV" group-title="綜合",HOY TV
-https://t3.iptv200.com:8443/live/hoy77.flv?sign=1796099550-9e4cffd175a6d07b9df699cbecf88eb8
-#EXTINF:-1 tvg-id="tv.52" tvg-name="中视新闻台" group-title="綜合",中视新闻台
-https://t41.iptv200.com:8443/live/zsxw.flv?sign=1796099550-27af1c1dfa3915b96f062c12047e075b
+https://t2.iptv200.com:8443/live/viutv.flv?sign=1796215932-396cc7ddd79c7866ec1e862230132fa6
+#EXTINF:-1 tvg-id="tv.41" tvg-name="HOY国际财经台" group-title="綜合",HOY国际财经台
+https://t1.iptv200.com:8443/live/hoy76.flv?sign=1796215932-778e3b3f42710ce59ada81eaef520841
+#EXTINF:-1 tvg-id="tv.45" tvg-name="港台电视31" group-title="綜合",港台电视31
+https://t23.iptv200.com:8443/live/rthk31.flv?sign=1796215932-c6e4da24762c5416d8eb53d962888967
+#EXTINF:-1 tvg-id="tv.39" tvg-name="ViuTV6" group-title="綜合",ViuTV6
+https://t11.iptv200.com:8443/live/viutv6.flv?sign=1796215932-cc31413c7ddac565b5623791605d4873
+#EXTINF:-1 tvg-id="tv.42" tvg-name="HOY资讯台" group-title="綜合",HOY资讯台
+https://t44.iptv200.com:8443/live/hoy78.flv?sign=1796215932-e0e5af5d6cc028dda079ca92c7f1da3a
 #EXTINF:-1 tvg-id="tv.46" tvg-name="港台电视32" group-title="綜合",港台电视32
-https://t1.iptv200.com:8443/live/rthk32.flv?sign=1796099550-98fcd089d17d84e0fef4116e08b283d6
+https://t1.iptv200.com:8443/live/rthk32.flv?sign=1796215933-df9f5ceb62c89dedd0509a4a4e70772d
+#EXTINF:-1 tvg-id="tv.50" tvg-name="东森新闻台" group-title="綜合",东森新闻台
+https://t41.iptv200.com:8443/live/dsxw.flv?sign=1796215933-0129ac4509802ff8af02d315f0853886
+#EXTINF:-1 tvg-id="tv.49" tvg-name="中天新闻台" group-title="綜合",中天新闻台
+https://t2.iptv200.com:8443/live/ztxw.flv?sign=1796215933-f3a2afa1983b4faf625adbed4497e117
+#EXTINF:-1 tvg-id="tv.43" tvg-name="HOY TV" group-title="綜合",HOY TV
+https://t2.iptv200.com:8443/live/hoy77.flv?sign=1796215933-1800c72fd4b848e0df8e9d801d0bd523
+#EXTINF:-1 tvg-id="tv.51" tvg-name="东森财经新闻台" group-title="綜合",东森财经新闻台
+https://t2.iptv200.com:8443/live/dscjxw.flv?sign=1796215933-3aad513aeedc45d0b20c8e6d05fb6873
 #EXTINF:-1 tvg-id="tv.53" tvg-name="台视新闻台" group-title="綜合",台视新闻台
-https://t41.iptv200.com:8443/live/tsxw.flv?sign=1796099550-2c1d1a5e496df919d0c7a37b9d2a9456
+https://t2.iptv200.com:8443/live/tsxw.flv?sign=1796215933-c0b95890748baef84586ab1126ce2959
 #EXTINF:-1 tvg-id="tv.54" tvg-name="三立新闻台" group-title="綜合",三立新闻台
-https://t45.iptv200.com:8443/live/slxw.flv?sign=1796099551-aad1b2825f443f4f39afc9ad31cf9ea7
-#EXTINF:-1 tvg-id="tv.56" tvg-name="民视新闻台" group-title="綜合",民视新闻台
-https://t1.iptv200.com:8443/live/msxw.flv?sign=1796099551-78c557dbec9efb60a3f55540739891b9
-#EXTINF:-1 tvg-id="tv.57" tvg-name="华视新闻台" group-title="綜合",华视新闻台
-https://t1.iptv200.com:8443/live/hsxw.flv?sign=1796099551-0323184dd1b4ab0247336e7f7c93bd82
+https://t45.iptv200.com:8443/live/slxw.flv?sign=1796215933-b228e0f1e4d6c12b8406a31309970194
 #EXTINF:-1 tvg-id="tv.58" tvg-name="镜电视新闻台" group-title="綜合",镜电视新闻台
-https://t11.iptv200.com:8443/live/mnews.flv?sign=1796099551-5ab0bef94dc76ebb8f72f055c0964dfd
+https://t2.iptv200.com:8443/live/mnews.flv?sign=1796215933-8e1c764b8fb67dddc05fdcd7dfc43fe0
+#EXTINF:-1 tvg-id="tv.57" tvg-name="华视新闻台" group-title="綜合",华视新闻台
+https://t11.iptv200.com:8443/live/hsxw.flv?sign=1796215933-66700f8514a9e4dd93f632186a095cf4
+#EXTINF:-1 tvg-id="tv.56" tvg-name="民视新闻台" group-title="綜合",民视新闻台
+https://t1.iptv200.com:8443/live/msxw.flv?sign=1796215933-b9c1f3e99e8e717508eefbe8257380d8
+#EXTINF:-1 tvg-id="tv.52" tvg-name="中视新闻台" group-title="綜合",中视新闻台
+https://t11.iptv200.com:8443/live/zsxw.flv?sign=1796215933-18a47e5141413f51d597031bd3d5f2cf
 #EXTINF:-1 tvg-id="tv.59" tvg-name="寰宇新闻台" group-title="綜合",寰宇新闻台
-https://t39.iptv200.com:8443/live/hyxw.flv?sign=1796099551-97343587192c58d1be740bd1a428d0de
-#EXTINF:-1 tvg-id="tv.60" tvg-name="寰宇新闻台湾台" group-title="綜合",寰宇新闻台湾台
-https://t39.iptv200.com:8443/live/hyxwtw.flv?sign=1796099551-0fcef07ebe737312179dd016a47803eb
-#EXTINF:-1 tvg-id="tv.62" tvg-name="非凡新闻" group-title="綜合",非凡新闻
-https://t3.iptv200.com:8443/live/tv581.flv?sign=1796099551-c8a10072533fa92e020cf487823634c7
+https://t1.iptv200.com:8443/live/hyxw.flv?sign=1796215933-2f5c8b41f1f94f20498db90c8114a06b
 #EXTINF:-1 tvg-id="tv.63" tvg-name="TVBS新闻台" group-title="綜合",TVBS新闻台
-https://t1.iptv200.com:8443/live/tvbsxw.flv?sign=1796099551-060b7080caf6a8cee79db82bb39f08d7
-#EXTINF:-1 tvg-id="tv.68" tvg-name="中视HD" group-title="綜合",中视HD
-https://t46.iptv200.com:8443/live/tv091.flv?sign=1796099551-14900e18261605008a5ae836e5a4f0f6
+https://t2.iptv200.com:8443/live/tvbsxw.flv?sign=1796215934-f291865a8e328e5abad40406732048e1
+#EXTINF:-1 tvg-id="tv.62" tvg-name="非凡新闻" group-title="綜合",非凡新闻
+https://t3.iptv200.com:8443/live/tv581.flv?sign=1796215934-15503e744d15177dbe305bd607994d16
+#EXTINF:-1 tvg-id="tv.60" tvg-name="寰宇新闻台湾台" group-title="綜合",寰宇新闻台湾台
+https://t39.iptv200.com:8443/live/hyxwtw.flv?sign=1796215934-1458e2968a84a4c2d6482934ef8325e9
 #EXTINF:-1 tvg-id="tv.65" tvg-name="TVBS HD" group-title="綜合",TVBS HD
-https://t41.iptv200.com:8443/live/tvbs.flv?sign=1796099551-e02fb13fab340fcae0efdbc6fcade31f
+https://t41.iptv200.com:8443/live/tvbs.flv?sign=1796215934-22e60c6cc3807a2c35ad4f3728dd2138
+#EXTINF:-1 tvg-id="tv.68" tvg-name="中视HD" group-title="綜合",中视HD
+https://t2.iptv200.com:8443/live/tv091.flv?sign=1796215934-4317d06c09c7fe8d4c1dc0d22f90b3b2
 #EXTINF:-1 tvg-id="tv.69" tvg-name="台视HD" group-title="綜合",台视HD
-https://t47.iptv200.com:8443/live/tv071.flv?sign=1796099551-abe9856f72de60f40733db03a696fa7b
+https://t3.iptv200.com:8443/live/tv071.flv?sign=1796215934-b5ac4a4435cee6f2236d95f7d4261977
 #EXTINF:-1 tvg-id="tv.70" tvg-name="民视HD" group-title="綜合",民视HD
-https://t47.iptv200.com:8443/live/tv051.flv?sign=1796099551-2dfc9e8708945c19c098a0116d684371
-#EXTINF:-1 tvg-id="tv.71" tvg-name="华视HD" group-title="綜合",华视HD
-https://t45.iptv200.com:8443/live/tv111.flv?sign=1796099551-600656b7840c3b05eac6703b0ef48875
+https://t2.iptv200.com:8443/live/tv051.flv?sign=1796215934-eaacf92cefd96098fc97ea5cba121e0b
 #EXTINF:-1 tvg-id="tv.78" tvg-name="纬来日本台" group-title="綜合",纬来日本台
-https://t1.iptv200.com:8443/live/tv771.flv?sign=1796099552-ef49c220f95f1f10e90e9aa59cebad95
-#EXTINF:-1 tvg-id="tv.77" tvg-name="緯來體育台" group-title="綜合",緯來體育台
-https://t41.iptv200.com:8443/live/wlty.flv?sign=1796099552-0ddd553d09e50e5c37fd5bb218f1bfc1
+https://t2.iptv200.com:8443/live/tv771.flv?sign=1796215934-c618c4c694b84c149a5b7812e7f3738b
 #EXTINF:-1 tvg-id="tv.79" tvg-name="纬来育乐台" group-title="綜合",纬来育乐台
-https://t1.iptv200.com:8443/live/tv701.flv?sign=1796099552-05590e010fce3b7b94dddb9117212439
+https://t2.iptv200.com:8443/live/tv701.flv?sign=1796215934-d7c226a361e669d680be74b91681bdb3
+#EXTINF:-1 tvg-id="tv.77" tvg-name="緯來體育台" group-title="綜合",緯來體育台
+https://t2.iptv200.com:8443/live/wlty.flv?sign=1796215934-18d1fc06460e0a89830c4165904e02a5
+#EXTINF:-1 tvg-id="tv.71" tvg-name="华视HD" group-title="綜合",华视HD
+https://t45.iptv200.com:8443/live/tv111.flv?sign=1796215934-346766bf7f2fc85bcc484b2a0eb59d8a
 #EXTINF:-1 tvg-id="tv.80" tvg-name="DAZN 1" group-title="綜合",DAZN 1
-https://t1.iptv200.com:8443/live/tv731.flv?sign=1796099552-4a99d05f9576d9a3c5d8ee7656256ea6
+https://t45.iptv200.com:8443/live/tv731.flv?sign=1796215934-f6c79e307df8b985bc1e4f2cfc2ab362
 #EXTINF:-1 tvg-id="tv.81" tvg-name="DAZN 2" group-title="綜合",DAZN 2
-https://t1.iptv200.com:8443/live/tv741.flv?sign=1796099552-d24be1f8a6be82dfc41cc490a2a9784c
-#EXTINF:-1 tvg-id="tv.83" tvg-name="爱尔达体育1台" group-title="綜合",爱尔达体育1台
-https://t39.iptv200.com:8443/live/eltasport1.flv?sign=1796099552-f48a6a85dccfb46455199f96ce00df33
-#EXTINF:-1 tvg-id="tv.84" tvg-name="爱尔达体育2台" group-title="綜合",爱尔达体育2台
-https://t44.iptv200.com:8443/live/eltasport2.flv?sign=1796099552-53d58fc5eb09e27576f090a79006fa5a
+https://t1.iptv200.com:8443/live/tv741.flv?sign=1796215934-3eb4da7c53709bd23cccccd500ebff17
 #EXTINF:-1 tvg-id="tv.94" tvg-name="BBC新闻" group-title="綜合",BBC新闻
-https://t2.iptv200.com:8443/live/bbcnews.flv?sign=1796099552-5bcf68053366a6bb4c76e2275c06a05f
+https://t3.iptv200.com:8443/live/bbcnews.flv?sign=1796215934-d6497ce6a0b7dcac785b4e4e77b0baf4
+#EXTINF:-1 tvg-id="tv.84" tvg-name="爱尔达体育2台" group-title="綜合",爱尔达体育2台
+https://t45.iptv200.com:8443/live/eltasport2.flv?sign=1796215934-e25ab8ad73ddce2094b1ca0e79db6be8
+#EXTINF:-1 tvg-id="tv.83" tvg-name="爱尔达体育1台" group-title="綜合",爱尔达体育1台
+https://t44.iptv200.com:8443/live/eltasport1.flv?sign=1796215935-da2145742fc8154c7a668f697fa3ee6e
 #EXTINF:-1 tvg-id="tv.97" tvg-name="MOMO综合台" group-title="綜合",MOMO综合台
-https://t2.iptv200.com:8443/live/tv761.flv?sign=1796099552-5ca79783aac86f054ad50ebfd2829f8c
+https://t2.iptv200.com:8443/live/tv761.flv?sign=1796215935-8dea72a72bbe9a4fb02b90eea04e6900
 #EXTINF:-1 tvg-id="tv.98" tvg-name="东森超视" group-title="綜合",东森超视
-https://t2.iptv200.com:8443/live/tv331.flv?sign=1796099552-8860522a12683a232006a27e8b6ed257
+https://t3.iptv200.com:8443/live/tv331.flv?sign=1796215935-f38651b15d1e1896808d766f7fd88379
 #EXTINF:-1 tvg-id="tv.117" tvg-name="广州综合" group-title="綜合",广州综合
 https://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
 #EXTINF:-1 tvg-id="tv.118" tvg-name="广州新闻" group-title="綜合",广州新闻
@@ -116,316 +116,316 @@ https://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
 #EXTINF:-1 tvg-id="tv.121" tvg-name="广州南国都市" group-title="綜合",广州南国都市
 https://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
 #EXTINF:-1 tvg-id="ty.3" tvg-name="广东体育" group-title="體育",广东体育
-https://t52.iptv200.com:8443/live/gdty.flv?sign=1796099553-88a5d9dc625ee5c552eab572b5a352d1
-#EXTINF:-1 tvg-id="ty.4" tvg-name="劲爆体育" group-title="體育",劲爆体育
-https://t1.iptv200.com:8443/live/jbty.flv?sign=1796099553-5dfc29eacab7243f7cee06966f1245e7
+https://t10.iptv200.com:8443/live/gdty.flv?sign=1796215935-4fd5806c23d2fce60162a5f6e5098aaa
 #EXTINF:-1 tvg-id="ty.6" tvg-name="新视觉HD" group-title="體育",新视觉HD
-https://p.iptv200.com/v/bstv.php?token=CoHDc8DxrRzn0Htb6Ij8EkjK&id=xsj
+https://p.iptv200.com/v/bstv.php?token=DwAHnI45ViUABBUjnvn748AL&id=xsj
+#EXTINF:-1 tvg-id="ty.4" tvg-name="劲爆体育" group-title="體育",劲爆体育
+https://t2.iptv200.com:8443/live/jbty.flv?sign=1796215935-2aab2f8dd50dfbd4d180a9931bb4ae9e
 #EXTINF:-1 tvg-id="ty.5" tvg-name="五星体育" group-title="體育",五星体育
-https://t11.iptv200.com:8443/live/wxty.flv?sign=1796099553-5d9dea1b16e3bb45d7e59a852841221f
+https://t2.iptv200.com:8443/live/wxty.flv?sign=1796215935-e72905e70e0fdea0a7eb06dd5a5f0e41
 #EXTINF:-1 tvg-id="ty.12" tvg-name="极速汽车" group-title="體育",极速汽车
-https://p.iptv200.com/v/bstv.php?token=2F23lojGXxMFnsJ6DtgcxEHI&id=jsqc
-#EXTINF:-1 tvg-id="ty.14" tvg-name="四海钓鱼" group-title="體育",四海钓鱼
-https://p.iptv200.com/v/migu8.php?token=s2jSXL0pr2cgLJY4ZBanJtqA&id=shdy
+https://p.iptv200.com/v/bstv.php?token=slxDYWh2p6zWPEFq8utTWa02&id=jsqc
 #EXTINF:-1 tvg-id="ty.13" tvg-name="游戏风云" group-title="體育",游戏风云
-https://p.iptv200.com/v/bstv.php?token=QVhUxqbeWDmGqF%2FmzxYVnrgw&id=yxfy
-#EXTINF:-1 tvg-id="ty.2" tvg-name="CCTV5+体育赛事" group-title="體育",CCTV5+体育赛事
-https://t3.iptv200.com:8443/live/cctv5p.flv?sign=1796099553-50a44e4e4ab1f71497b81e5113c74621
-#EXTINF:-1 tvg-id="ty.1" tvg-name="CCTV5体育" group-title="體育",CCTV5体育
-https://s15.iptv200.com:8443/live/cctv5.flv?sign=1796099554-9da1b2bff1dbb7741437f535e2060eea
+https://p.iptv200.com/v/bstv.php?token=hAYPR1zqRu3UngQ%2BgMSUWm%2Fz&id=yxfy
+#EXTINF:-1 tvg-id="ty.14" tvg-name="四海钓鱼" group-title="體育",四海钓鱼
+https://p.iptv200.com/v/migu8.php?token=mQX7N75pLp4vpk5pZOPK7Bzi&id=shdy
 #EXTINF:-1 tvg-id="ty.15" tvg-name="快乐垂钓" group-title="體育",快乐垂钓
 https://p.iptv200.com/v/hunantv.php?id=218
 #EXTINF:-1 tvg-id="ty.16" tvg-name="先锋乒羽" group-title="體育",先锋乒羽
 https://p.iptv200.com/v/hunantv.php?id=329
+#EXTINF:-1 tvg-id="ty.1" tvg-name="CCTV5体育" group-title="體育",CCTV5体育
+https://t52.iptv200.com:8443/live/cctv5.flv?sign=1796215936-f904075194b89782b46bf855ff2bc36b
+#EXTINF:-1 tvg-id="ty.2" tvg-name="CCTV5+体育赛事" group-title="體育",CCTV5+体育赛事
+https://t2.iptv200.com:8443/live/cctv5p.flv?sign=1796215936-82cb0a6e9cdc421622ecc38d872e0934
 #EXTINF:-1 tvg-id="ty.19" tvg-name="南国都市" group-title="體育",南国都市
 https://justsometime.gztv.com/sec/shenghuos.m3u8
 #EXTINF:-1 tvg-id="ty.20" tvg-name="广州竞赛" group-title="體育",广州竞赛
 https://justsometime.gztv.com/sec/jingsai.m3u8
 #EXTINF:-1 tvg-id="ty.22" tvg-name="魅力足球" group-title="體育",魅力足球
-https://p.iptv200.com/v/bstv.php?token=FaE%2FqtAkmNIDBVhW8OwlUNk7&id=mlzq
+https://p.iptv200.com/v/bstv.php?token=rYHjspib%2FVewwNJv47Oa3SS%2B&id=mlzq
 #EXTINF:-1 tvg-id="ty.23" tvg-name="緯來體育台" group-title="體育",緯來體育台
-https://t44.iptv200.com:8443/live/wlty.flv?sign=1796099554-0c1a84e174b327bc942c781708dab9c6
-#EXTINF:-1 tvg-id="ty.25" tvg-name="ELEVEN 2（DAZN 2）" group-title="體育",ELEVEN 2（DAZN 2）
-https://t45.iptv200.com:8443/live/tv741.flv?sign=1796099554-2730f40beb9fe42fc6c6fe6c6bccdfdb
+https://t39.iptv200.com:8443/live/wlty.flv?sign=1796215936-0f36c92ac7aa545b8508de2575a5854a
 #EXTINF:-1 tvg-id="ty.24" tvg-name="ELEVEN 1（DAZN 1）" group-title="體育",ELEVEN 1（DAZN 1）
-https://t2.iptv200.com:8443/live/tv731.flv?sign=1796099554-5a3602d7759490d3a43b7c7a71616bfa
-#EXTINF:-1 tvg-id="ty.7" tvg-name="CCTV16奥林匹克" group-title="體育",CCTV16奥林匹克
-https://t3.iptv200.com:8443/live/cctv16.flv?sign=1796099554-7d4c1fa3c10a0ca97faca6b38aee9d34
+https://t3.iptv200.com:8443/live/tv731.flv?sign=1796215936-529020a0754043b2014ae53d998d36b6
+#EXTINF:-1 tvg-id="ty.25" tvg-name="ELEVEN 2（DAZN 2）" group-title="體育",ELEVEN 2（DAZN 2）
+https://t47.iptv200.com:8443/live/tv741.flv?sign=1796215937-35b9da786c36538c9142e7ac7183badd
 #EXTINF:-1 tvg-id="ty.28" tvg-name="爱尔达体育1台" group-title="體育",爱尔达体育1台
-https://t39.iptv200.com:8443/live/eltasport1.flv?sign=1796099555-00b14c17d0da11944e529b0202bd3d29
+https://t44.iptv200.com:8443/live/eltasport1.flv?sign=1796215937-501d44af5b2e2f79a1437ed849e9edf7
 #EXTINF:-1 tvg-id="ty.29" tvg-name="爱尔达体育2台" group-title="體育",爱尔达体育2台
-https://t1.iptv200.com:8443/live/eltasport2.flv?sign=1796099555-955e749ca8a34a18b76182a995b6f659
+https://t5.iptv200.com:8443/live/eltasport2.flv?sign=1796215937-ba60a1ca669043cc5a3708e812c6b055
+#EXTINF:-1 tvg-id="ty.7" tvg-name="CCTV16奥林匹克" group-title="體育",CCTV16奥林匹克
+https://t3.iptv200.com:8443/live/cctv16.flv?sign=1796215937-efc2cc95d2c203340725a2e283bd6019
 #EXTINF:-1 tvg-id="ty.21" tvg-name="CCTV风云足球" group-title="體育",CCTV风云足球
-https://p.iptv200.com/v/ysp.m3u8?token=pfr1Bg4k06LUnQ0EfzS6qB6T&xra=6&id=fyzq
-#EXTINF:-1 tvg-id="ys.3" tvg-name="CCTV3综艺" group-title="央視",CCTV3综艺
-https://t2.iptv200.com:8443/live/cctv3.flv?sign=1796099556-cd1a63a3a957df7aa8a432f7afd192b1
+https://p.iptv200.com/v/ysp.m3u8?token=yCdeTJaJqK2WlDgzMYvvjLPc&xra=8&id=fyzq
 #EXTINF:-1 tvg-id="ys.1" tvg-name="CCTV1综合" group-title="央視",CCTV1综合
-https://t40.iptv200.com:8443/live/cctv1.flv?sign=1796099556-9f003f0b4d557b646898cde7ef4aba78
+https://t11.iptv200.com:8443/live/cctv1.flv?sign=1796215938-82b5d4d7f1bfb8ff8ea68cd5c1d3d004
+#EXTINF:-1 tvg-id="ys.3" tvg-name="CCTV3综艺" group-title="央視",CCTV3综艺
+https://t2.iptv200.com:8443/live/cctv3.flv?sign=1796215938-be6e48b36136811cb0c7686757e3ca98
 #EXTINF:-1 tvg-id="ys.2" tvg-name="CCTV2财经" group-title="央視",CCTV2财经
-https://t1.iptv200.com:8443/live/cctv2.flv?sign=1796099556-626cb7c9dc734746917b9e26ae94b021
-#EXTINF:-1 tvg-id="ys.4" tvg-name="CCTV4中文国际" group-title="央視",CCTV4中文国际
-https://t3.iptv200.com:8443/live/cctv4.flv?sign=1796099556-d3a303b5432b83e92308647c2a93fd90
+https://t2.iptv200.com:8443/live/cctv2.flv?sign=1796215938-407c4f2d2e97c51b6449f6f395d0f5e6
 #EXTINF:-1 tvg-id="ys.5" tvg-name="CCTV5体育" group-title="央視",CCTV5体育
-https://t57.iptv200.com:8443/live/cctv5.flv?sign=1796099556-49c50c755070be7e0e3b19060a0e7ff7
+https://t57.iptv200.com:8443/live/cctv5.flv?sign=1796215938-9985952a183a7038a5f84f6168e3f64d
+#EXTINF:-1 tvg-id="ys.4" tvg-name="CCTV4中文国际" group-title="央視",CCTV4中文国际
+https://t2.iptv200.com:8443/live/cctv4.flv?sign=1796215938-19982907a037fdccb651395a4f352312
 #EXTINF:-1 tvg-id="ys.6" tvg-name="CCTV5+体育赛事" group-title="央視",CCTV5+体育赛事
-https://t10.iptv200.com:8443/live/cctv5p.flv?sign=1796099556-38a340ea42f71dff90f28dc947956d5d
+https://t39.iptv200.com:8443/live/cctv5p.flv?sign=1796215939-eb5da82cb185dbcf1466a9dc9fbac8cf
 #EXTINF:-1 tvg-id="ys.7" tvg-name="CCTV6电影" group-title="央視",CCTV6电影
-https://t1.iptv200.com:8443/live/cctv6.flv?sign=1796099557-075a92f7b39f5deabb8563a7d3462611
+https://t2.iptv200.com:8443/live/cctv6.flv?sign=1796215939-90a59dd1d4a75c994723db588fe9400f
 #EXTINF:-1 tvg-id="ys.8" tvg-name="CCTV7国防军事" group-title="央視",CCTV7国防军事
-https://t1.iptv200.com:8443/live/cctv7.flv?sign=1796099557-c1200a624ccfe5968a53595c5776903a
-#EXTINF:-1 tvg-id="ys.9" tvg-name="CCTV8电视剧" group-title="央視",CCTV8电视剧
-https://t2.iptv200.com:8443/live/cctv8.flv?sign=1796099557-173ffce42671c8659ee645cebf8cdae8
-#EXTINF:-1 tvg-id="ys.10" tvg-name="CCTV9纪录" group-title="央視",CCTV9纪录
-https://t3.iptv200.com:8443/live/cctv9.flv?sign=1796099557-55c283c64ef745b78cc3d2b000b6b148
-#EXTINF:-1 tvg-id="ys.11" tvg-name="CCTV10科教" group-title="央視",CCTV10科教
-https://t1.iptv200.com:8443/live/cctv10.flv?sign=1796099557-658d50691ae5376e89d8c5224ba9245e
+https://t1.iptv200.com:8443/live/cctv7.flv?sign=1796215940-cf2c5eebfba7d62083de6e7f0352f740
 #EXTINF:-1 tvg-id="ys.12" tvg-name="CCTV11戏曲" group-title="央視",CCTV11戏曲
-https://t3.iptv200.com:8443/live/cctv11.flv?sign=1796099557-d86534363353fb739b3837de97d945f2
+https://t3.iptv200.com:8443/live/cctv11.flv?sign=1796215940-b9dbff4bca0c5ccbd3481df1cb0e8b02
+#EXTINF:-1 tvg-id="ys.9" tvg-name="CCTV8电视剧" group-title="央視",CCTV8电视剧
+https://t3.iptv200.com:8443/live/cctv8.flv?sign=1796215940-d5eff10f776fb8e636f1df2d888c95f2
+#EXTINF:-1 tvg-id="ys.11" tvg-name="CCTV10科教" group-title="央視",CCTV10科教
+https://t2.iptv200.com:8443/live/cctv10.flv?sign=1796215940-8e56904aa8b3cf03193827c59ea86123
+#EXTINF:-1 tvg-id="ys.10" tvg-name="CCTV9纪录" group-title="央視",CCTV9纪录
+https://t3.iptv200.com:8443/live/cctv9.flv?sign=1796215940-d10bb6ce0520c5323f21880afa1cf8f0
 #EXTINF:-1 tvg-id="ys.13" tvg-name="CCTV12社会与法" group-title="央視",CCTV12社会与法
-https://t2.iptv200.com:8443/live/cctv12.flv?sign=1796099558-89e9339de83916d85935d41474e512f8
-#EXTINF:-1 tvg-id="ys.14" tvg-name="CCTV13新闻" group-title="央視",CCTV13新闻
-https://t24.iptv200.com:8443/live/cctv13.flv?sign=1796099558-92a5ebd41d887f78d28f5585e2910ac1
-#EXTINF:-1 tvg-id="ys.15" tvg-name="CCTV14少儿" group-title="央視",CCTV14少儿
-https://t1.iptv200.com:8443/live/cctv14.flv?sign=1796099558-cccd967b7e313522ab3440934abcdf4a
+https://t2.iptv200.com:8443/live/cctv12.flv?sign=1796215941-b9222f982e9f18477720bda02fe059d5
 #EXTINF:-1 tvg-id="ys.16" tvg-name="CCTV15音乐" group-title="央視",CCTV15音乐
-https://t2.iptv200.com:8443/live/cctv15.flv?sign=1796099559-69ab8b6a88cf89516974e5f6b0f1f736
+https://t2.iptv200.com:8443/live/cctv15.flv?sign=1796215941-c0f952e55d4b5784327b56677afcbd9f
+#EXTINF:-1 tvg-id="ys.14" tvg-name="CCTV13新闻" group-title="央視",CCTV13新闻
+https://t62.iptv200.com:8443/live/cctv13.flv?sign=1796215941-893cc3fd1f0043d23a0844f0037653ee
 #EXTINF:-1 tvg-id="ys.18" tvg-name="CCTV17农业农村" group-title="央視",CCTV17农业农村
-https://t3.iptv200.com:8443/live/cctv17.flv?sign=1796099559-0b9ad28198c04d228870ac7dfaf39273
+https://t1.iptv200.com:8443/live/cctv17.flv?sign=1796215941-8fae09f74e6e90b3b7dd292bd1361468
 #EXTINF:-1 tvg-id="ys.17" tvg-name="CCTV16奥林匹克" group-title="央視",CCTV16奥林匹克
-https://t3.iptv200.com:8443/live/cctv16.flv?sign=1796099559-232f26f1465ba5af13712f88460bf0d3
+https://t3.iptv200.com:8443/live/cctv16.flv?sign=1796215942-3e5f806ea6e9edd3b019a98b3f6600b4
+#EXTINF:-1 tvg-id="ys.15" tvg-name="CCTV14少儿" group-title="央視",CCTV14少儿
+https://t2.iptv200.com:8443/live/cctv14.flv?sign=1796215942-d709d02da62c2e2c539ab089d5019ab0
 #EXTINF:-1 tvg-id="ys.21" tvg-name="CCTV4欧洲HD" group-title="央視",CCTV4欧洲HD
-https://p.iptv200.com/v/migu8.php?token=oiAhZW%2F8uEOob0qeWboxfRal&id=cctv4o
-#EXTINF:-1 tvg-id="ys.22" tvg-name="CCTV4美洲HD" group-title="央視",CCTV4美洲HD
-https://p.iptv200.com/v/migu8.php?token=YzqEucNNAxZm0H%2BfIFBIa85b&id=cctv4a
+https://p.iptv200.com/v/migu8.php?token=6tzbR8W6MEMXdRdE4qMNSpYm&id=cctv4o
 #EXTINF:-1 tvg-id="ys.24" tvg-name="CGTN纪录" group-title="央視",CGTN纪录
 https://livedoc.cgtn.com/500d/prog_index.m3u8
+#EXTINF:-1 tvg-id="ys.22" tvg-name="CCTV4美洲HD" group-title="央視",CCTV4美洲HD
+https://p.iptv200.com/v/migu8.php?token=RTC6qk9IuRVYss1%2FwsQDQtV1&id=cctv4a
 #EXTINF:-1 tvg-id="ys.19" tvg-name="CCTV4k高清" group-title="央視",CCTV4k高清
-https://p.iptv200.com/v/ysp.m3u8?token=rXhOSzG1P9p%2FsuybHm86npI9&xra=8&id=cctv4k
+https://p.iptv200.com/v/ysp.m3u8?token=iK20vzqC0u7GOS0vdYvFzKLd&xra=8&id=cctv4k
 #EXTINF:-1 tvg-id="ys.23" tvg-name="CGTN" group-title="央視",CGTN
 https://news.cgtn.com/resource/live/english/cgtn-news.m3u8
 #EXTINF:-1 tvg-id="ys.25" tvg-name="CCTV阿拉伯语" group-title="央視",CCTV阿拉伯语
 http://livear.cgtn.com/1000a/prog_index.m3u8
 #EXTINF:-1 tvg-id="ys.26" tvg-name="CCTV法语" group-title="央視",CCTV法语
 https://livefr.cgtn.com/1000f/prog_index.m3u8
+#EXTINF:-1 tvg-id="ys.30" tvg-name="CETV-2" group-title="央視",CETV-2
+https://p.iptv200.com/v/migu8.php?token=sUm5XIhRW9KUWy2CnUjFV9W2&id=cetv2
 #EXTINF:-1 tvg-id="ys.27" tvg-name="CCTV西班牙语" group-title="央視",CCTV西班牙语
 http://livees.cgtn.com/1000e/prog_index.m3u8
-#EXTINF:-1 tvg-id="ys.30" tvg-name="CETV-2" group-title="央視",CETV-2
-https://p.iptv200.com/v/migu8.php?token=RnoblEFjae3NI8fA2M%2FS8KJf&id=cetv2
 #EXTINF:-1 tvg-id="ys.31" tvg-name="CETV-3" group-title="央視",CETV-3
-https://p.iptv200.com/v/migu8.php?token=nEfUKER0%2FO2D%2FN%2BhINxPOJXR&id=cetv3
+https://p.iptv200.com/v/migu8.php?token=7Y2OMPlJbxlhLEeZIodT2xDr&id=cetv3
 #EXTINF:-1 tvg-id="ys.32" tvg-name="CETV-4" group-title="央視",CETV-4
-https://p.iptv200.com/v/migu8.php?token=WUwewd8O%2BaDjdKTDePRMHDMJ&id=cetv4
+https://p.iptv200.com/v/migu8.php?token=yVVhxP5ZFR5CPrnPc6eXIayc&id=cetv4
 #EXTINF:-1 tvg-id="ys.33" tvg-name="CCTV兵器科技" group-title="央視",CCTV兵器科技
-https://p.iptv200.com/v/ysp.m3u8?token=x%2BXbtpQmPQWrZuaewoHliCdZ&xra=7&id=bqkj
+https://p.iptv200.com/v/ysp.m3u8?token=qNHdMb7yD5GSeWzhhJE1WRCR&xra=8&id=bqkj
 #EXTINF:-1 tvg-id="ys.28" tvg-name="CCTV俄语" group-title="央視",CCTV俄语
 http://liveru.cgtn.com/1000r/prog_index.m3u8
 #EXTINF:-1 tvg-id="ys.20" tvg-name="CCTV8k高清" group-title="央視",CCTV8k高清
-https://p.iptv200.com/v/ysp.m3u8?token=kHzQm%2BkWIUCsIU2PSjUVjZU6&xra=6&id=cctv8k
+https://p.iptv200.com/v/ysp.m3u8?token=c0Zv1uwg4lZwfTltrR1EFqpw&xra=6&id=cctv8k
 #EXTINF:-1 tvg-id="ys.34" tvg-name="CCTV怀旧剧场" group-title="央視",CCTV怀旧剧场
-https://p.iptv200.com/v/ysp.m3u8?token=lvsvbtGrm7f6mXAxS3dFu4wk&xra=7&id=hjjc
+https://p.iptv200.com/v/ysp.m3u8?token=ENI5FmDFYNKZg4AYPIy%2FiqDf&xra=6&id=hjjc
 #EXTINF:-1 tvg-id="ys.35" tvg-name="CCTV第一剧场" group-title="央視",CCTV第一剧场
-https://p.iptv200.com/v/ysp.m3u8?token=p%2F5cAIH8%2BJepT7IWiiyXQRb2&xra=6&id=dyjc
+https://p.iptv200.com/v/ysp.m3u8?token=39srjBWeLV%2BHBCxY%2B50jyCOt&xra=7&id=dyjc
 #EXTINF:-1 tvg-id="ys.36" tvg-name="CCTV风云剧场" group-title="央視",CCTV风云剧场
-https://p.iptv200.com/v/ysp.m3u8?token=%2BZO57uiVIlMOls1kYJrLtrsI&xra=6&id=fyjc
-#EXTINF:-1 tvg-id="ys.37" tvg-name="CCTV风云音乐" group-title="央視",CCTV风云音乐
-https://p.iptv200.com/v/ysp.m3u8?token=2rcyRoReBW9nypbPDpvZmEZd&xra=6&id=fyyy
+https://p.iptv200.com/v/ysp.m3u8?token=Wu6r1LWXChHmWVCwQeRMknAZ&xra=9&id=fyjc
 #EXTINF:-1 tvg-id="ys.29" tvg-name="CETV-1" group-title="央視",CETV-1
-https://p.iptv200.com/v/migu8.php?token=xMZgsd2CaaF7V2K1mbPlxJbD&id=cetv1
-#EXTINF:-1 tvg-id="ys.40" tvg-name="CCTV文化精品" group-title="央視",CCTV文化精品
-https://p.iptv200.com/v/ysp.m3u8?token=jytwLvo4Vx7EhgVIxtoEWJf5&xra=8&id=whjp
-#EXTINF:-1 tvg-id="ys.39" tvg-name="CCTV世界地理" group-title="央視",CCTV世界地理
-https://p.iptv200.com/v/ysp.m3u8?token=YFfxL3fD7KP6HQiENj9QTAa8&xra=9&id=sjdl
+https://p.iptv200.com/v/migu8.php?token=Qvw76tLhYG1G1d7hA7UjjENq&id=cetv1
+#EXTINF:-1 tvg-id="ys.37" tvg-name="CCTV风云音乐" group-title="央視",CCTV风云音乐
+https://p.iptv200.com/v/ysp.m3u8?token=gu6m18CIPZfHv5M1x0ysGYDd&xra=9&id=fyyy
 #EXTINF:-1 tvg-id="ys.38" tvg-name="CCTV风云足球" group-title="央視",CCTV风云足球
-https://p.iptv200.com/v/ysp.m3u8?token=qfz2VA4ggKjUnQ0EfzS6qB%2BV&xra=9&id=fyzq
-#EXTINF:-1 tvg-id="ys.41" tvg-name="CCTV央视台球" group-title="央視",CCTV央视台球
-https://p.iptv200.com/v/ysp.m3u8?token=fOg6iYW9%2FfQlx0PZNnhEE8yx&xra=7&id=ystq
-#EXTINF:-1 tvg-id="ys.43" tvg-name="CCTV女性时尚" group-title="央視",CCTV女性时尚
-https://p.iptv200.com/v/ysp.m3u8?token=dRWqzolgA0iWSB7egS8XmHQw&xra=7&id=nxss
+https://p.iptv200.com/v/ysp.m3u8?token=yCANHMDbrq2WlDgzMYvvjLLd&xra=7&id=fyzq
+#EXTINF:-1 tvg-id="ys.40" tvg-name="CCTV文化精品" group-title="央視",CCTV文化精品
+https://p.iptv200.com/v/ysp.m3u8?token=oiV6nkrLiGaLImwYhfGwedx%2F&xra=6&id=whjp
+#EXTINF:-1 tvg-id="ys.39" tvg-name="CCTV世界地理" group-title="央視",CCTV世界地理
+https://p.iptv200.com/v/ysp.m3u8?token=8u%2FUvxzAvEyTlwt2o5XLWDRy&xra=9&id=sjdl
 #EXTINF:-1 tvg-id="ys.42" tvg-name="CCTV高尔夫网球" group-title="央視",CCTV高尔夫网球
-https://p.iptv200.com/v/ysp.m3u8?token=70vTZkV3gpQTn34EpSSM7zIA&xra=7&id=gefwq
+https://p.iptv200.com/v/ysp.m3u8?token=TN3IEtLA07d43bTlIWYkeovq&xra=9&id=gefwq
+#EXTINF:-1 tvg-id="ys.41" tvg-name="CCTV央视台球" group-title="央視",CCTV央视台球
+https://p.iptv200.com/v/ysp.m3u8?token=I1WF6mD107b99cgcZbM%2BCOdD&xra=7&id=ystq
+#EXTINF:-1 tvg-id="ys.43" tvg-name="CCTV女性时尚" group-title="央視",CCTV女性时尚
+https://p.iptv200.com/v/ysp.m3u8?token=bIhPlQ8IgmBlVhcJqO6OtMUD&xra=9&id=nxss
 #EXTINF:-1 tvg-id="ws.1" tvg-name="湖南卫视" group-title="衛視",湖南卫视
-https://t1.iptv200.com:8443/live/hunws.flv?sign=1796099564-74aed620ef864aabab861c0b325e3342
+https://t41.iptv200.com:8443/live/hunws.flv?sign=1796215947-f93ecf1d0c858bf38a9d8ceb5e75264e
 #EXTINF:-1 tvg-id="ws.2" tvg-name="江苏卫视" group-title="衛視",江苏卫视
-https://t2.iptv200.com:8443/live/jsws.flv?sign=1796099564-9bda7a49073096128902f61c160a3752
+https://t2.iptv200.com:8443/live/jsws.flv?sign=1796215947-8cec1a1f4f858abc2619cbfe72f1b774
 #EXTINF:-1 tvg-id="ws.3" tvg-name="浙江卫视" group-title="衛視",浙江卫视
-https://t2.iptv200.com:8443/live/zjws.flv?sign=1796099564-85795c2fd375fc959a5bdeaa235edb74
+https://t1.iptv200.com:8443/live/zjws.flv?sign=1796215948-1be7883b9fdbd2bbd311c60e22b3f6ea
 #EXTINF:-1 tvg-id="ws.4" tvg-name="东方卫视" group-title="衛視",东方卫视
-https://t1.iptv200.com:8443/live/dfws.flv?sign=1796099565-f8c5b61484e0195828faf506219b952a
+https://t3.iptv200.com:8443/live/dfws.flv?sign=1796215948-fc2b8c046a26c72e17ac734ef887497f
 #EXTINF:-1 tvg-id="ws.5" tvg-name="北京卫视" group-title="衛視",北京卫视
-https://t3.iptv200.com:8443/live/bjws.flv?sign=1796099565-63df62cbbb552e644e8344ee58738d98
+https://t3.iptv200.com:8443/live/bjws.flv?sign=1796215948-25de48f79900e33e94dff0acfe016024
 #EXTINF:-1 tvg-id="ws.6" tvg-name="深圳卫视" group-title="衛視",深圳卫视
-https://t1.iptv200.com:8443/live/szws.flv?sign=1796099565-bd5f043c1c2fac6b9a38a48ce1ffc166
+https://t2.iptv200.com:8443/live/szws.flv?sign=1796215948-644843adfcd3f6990ec7c09ce7c59210
 #EXTINF:-1 tvg-id="ws.8" tvg-name="安徽卫视" group-title="衛視",安徽卫视
-https://t3.iptv200.com:8443/live/ahws.flv?sign=1796099566-e8e470232916a120e2c0fb98461f3eb5
+https://t3.iptv200.com:8443/live/ahws.flv?sign=1796215949-90f916977e84d81409bfc6c3c1378355
 #EXTINF:-1 tvg-id="ws.7" tvg-name="广东卫视" group-title="衛視",广东卫视
-https://t3.iptv200.com:8443/live/gdws.flv?sign=1796099566-840e1ad3760058f38e6db9cae82232ff
-#EXTINF:-1 tvg-id="ws.9" tvg-name="东南卫视" group-title="衛視",东南卫视
-https://t3.iptv200.com:8443/live/dnws.flv?sign=1796099566-d93ad7b55a8b66b7fe6adc0c5bd3d4ef
+https://t1.iptv200.com:8443/live/gdws.flv?sign=1796215949-98cc3c47d8c8d2d783efa315c62fc32d
 #EXTINF:-1 tvg-id="ws.10" tvg-name="河北卫视" group-title="衛視",河北卫视
-https://p.iptv200.com/v/cqyx.php?token=6gRTOcj4iiUr3BqYp%2FaEpaUF&id=hbws
+https://p.iptv200.com/v/cqyx.php?token=lQpqO9TY0QyJaAetvKiQ%2BHz4&id=hbws
+#EXTINF:-1 tvg-id="ws.9" tvg-name="东南卫视" group-title="衛視",东南卫视
+https://t2.iptv200.com:8443/live/dnws.flv?sign=1796215949-e3756d44cd6861dda0a926c9b278b0ce
 #EXTINF:-1 tvg-id="ws.11" tvg-name="黑龙江卫视" group-title="衛視",黑龙江卫视
-https://t3.iptv200.com:8443/live/hljws.flv?sign=1796099566-a1bf322bdbdc3cf5cc42a70b81aeab34
+https://t1.iptv200.com:8443/live/hljws.flv?sign=1796215949-04670557fa2425cbcbab516fec4e56d7
 #EXTINF:-1 tvg-id="ws.12" tvg-name="湖北卫视" group-title="衛視",湖北卫视
-https://t2.iptv200.com:8443/live/hubws.flv?sign=1796099567-f49aa9b8909e9114698e50bffe6680c5
+https://t3.iptv200.com:8443/live/hubws.flv?sign=1796215950-4a4fab666b183e65c2696b1f9e9a34d3
 #EXTINF:-1 tvg-id="ws.15" tvg-name="海南卫视" group-title="衛視",海南卫视
-https://p.iptv200.com/v/migu8.php?token=Ud8U0naNinHiFQRMRxN%2FUJfr&id=hinws
-#EXTINF:-1 tvg-id="ws.14" tvg-name="辽宁卫视" group-title="衛視",辽宁卫视
-https://t1.iptv200.com:8443/live/lnws.flv?sign=1796099567-7482ba95a631e378d0f43f8aa1acf666
+https://p.iptv200.com/v/migu8.php?token=Ss135Lmw2RgPFV4f2lkMJ6I%2F&id=hinws
 #EXTINF:-1 tvg-id="ws.13" tvg-name="江西卫视" group-title="衛視",江西卫视
-https://t1.iptv200.com:8443/live/jxws.flv?sign=1796099567-f41bb0446d0bfbc8e9580a56549654d6
+https://t2.iptv200.com:8443/live/jxws.flv?sign=1796215950-5038dded669e4a935d5acf6ccb975a58
+#EXTINF:-1 tvg-id="ws.14" tvg-name="辽宁卫视" group-title="衛視",辽宁卫视
+https://t1.iptv200.com:8443/live/lnws.flv?sign=1796215950-d3cece3b0a7073d955cc02c4393944ef
 #EXTINF:-1 tvg-id="ws.16" tvg-name="山东卫视" group-title="衛視",山东卫视
-https://t3.iptv200.com:8443/live/sdws.flv?sign=1796099567-9463ba0cd00c40ef4f4cd72f97e4223b
+https://t1.iptv200.com:8443/live/sdws.flv?sign=1796215951-f96180db35d416df415cacafe8033dd5
 #EXTINF:-1 tvg-id="ws.17" tvg-name="四川卫视" group-title="衛視",四川卫视
-https://t1.iptv200.com/live/scws.m3u8?sign=1796099568-6b240e1da00adf3bb1cbb8bf3ac9d51e
+https://t2.iptv200.com/live/scws.m3u8?sign=1796215951-f57430c96783c15c1970802a38cbe8e0
 #EXTINF:-1 tvg-id="ws.18" tvg-name="天津卫视" group-title="衛視",天津卫视
-https://t2.iptv200.com:8443/live/tjws.flv?sign=1796099568-0fa4a44db2035294303df5e1605b4b22
-#EXTINF:-1 tvg-id="ws.19" tvg-name="重庆卫视" group-title="衛視",重庆卫视
-https://t1.iptv200.com:8443/live/cqws.flv?sign=1796099568-cc53c52540f43f1382036eacc6bcc0ae
-#EXTINF:-1 tvg-id="ws.21" tvg-name="吉林卫视" group-title="衛視",吉林卫视
-https://p.iptv200.com/v/migu8.php?token=fsbQzP2ERY522fqut5CCJhCW&id=jlws
+https://t1.iptv200.com:8443/live/tjws.flv?sign=1796215951-792a6fcba3aaa433422d00bf398237bb
 #EXTINF:-1 tvg-id="ws.23" tvg-name="河南卫视" group-title="衛視",河南卫视
-https://p.iptv200.com/v/cqyx.php?token=DNXB5SBnd9z97znAaUhrc3IV&id=hnws
-#EXTINF:-1 tvg-id="ws.20" tvg-name="贵州卫视" group-title="衛視",贵州卫视
-https://p.iptv200.com/v/cqyx.php?token=ID6EztlcrXOR%2Fn5EyxaBEJRz&id=gzws
+https://p.iptv200.com/v/cqyx.php?token=aHRrBbFVDHoG6Q%2FKVlLLijke&id=hnws
+#EXTINF:-1 tvg-id="ws.21" tvg-name="吉林卫视" group-title="衛視",吉林卫视
+https://p.iptv200.com/v/migu8.php?token=WXyJToCqAsBcVaTarHTKAZ1o&id=jlws
+#EXTINF:-1 tvg-id="ws.19" tvg-name="重庆卫视" group-title="衛視",重庆卫视
+https://t3.iptv200.com:8443/live/cqws.flv?sign=1796215952-9bc1327859c59cf06e5e0cdc040be819
 #EXTINF:-1 tvg-id="ws.22" tvg-name="广西卫视" group-title="衛視",广西卫视
-https://p.iptv200.com/v/cqyx.php?token=sz208XvCIlqtKMUFQos9xgTj&id=gxws
-#EXTINF:-1 tvg-id="ws.24" tvg-name="甘肃卫视" group-title="衛視",甘肃卫视
-https://p.iptv200.com/v/cqyx.php?token=As2ryAuw0Yjd0XG0rRryMtsE&id=gsws
+https://p.iptv200.com/v/cqyx.php?token=yq4JwZeQaogDRzhWe3HrOr%2BF&id=gxws
+#EXTINF:-1 tvg-id="ws.20" tvg-name="贵州卫视" group-title="衛視",贵州卫视
+https://p.iptv200.com/v/cqyx.php?token=l3i4LDDLAnGenaPJ7KBcC8Sm&id=gzws
 #EXTINF:-1 tvg-id="ws.25" tvg-name="青海卫视" group-title="衛視",青海卫视
-https://p.iptv200.com/v/migu8.php?token=foNbo7MiNefzEkzdrpei7IVu&id=qhws
+https://p.iptv200.com/v/migu8.php?token=1TpDH7UxWf3CeQtt%2BfMssxgs&id=qhws
+#EXTINF:-1 tvg-id="ws.24" tvg-name="甘肃卫视" group-title="衛視",甘肃卫视
+https://p.iptv200.com/v/cqyx.php?token=AL0dbWCLgdCbJSGbP6s2K6TO&id=gsws
 #EXTINF:-1 tvg-id="ws.26" tvg-name="云南卫视" group-title="衛視",云南卫视
-https://p.iptv200.com/v/cqyx.php?token=NB08OhU9vzp3k8iLam9H1tOn&id=ynws
-#EXTINF:-1 tvg-id="ws.28" tvg-name="山西卫视" group-title="衛視",山西卫视
-https://t1.iptv200.com/live/sxiws.m3u8?sign=1796099570-096b6b4593717c4a7eda2b9be61f9b50
+https://p.iptv200.com/v/cqyx.php?token=ATK2fqiTK%2Fk8QFjAx%2BlMHubN&id=ynws
 #EXTINF:-1 tvg-id="ws.29" tvg-name="陕西卫视" group-title="衛視",陕西卫视
-https://p.iptv200.com/v/migu8.php?token=3Ju9T1gzGw5um8j%2BjXCdtmGB&id=sxws
+https://p.iptv200.com/v/migu8.php?token=yLbdkvFIKK5RuvXi4SnYgbqG&id=sxws
 #EXTINF:-1 tvg-id="ws.27" tvg-name="内蒙古卫视" group-title="衛視",内蒙古卫视
-https://p.iptv200.com/v/cqyx.php?token=lUl6XVbO9GKwjX6ghg8Ngmes&id=nmws
-#EXTINF:-1 tvg-id="ws.35" tvg-name="康巴卫视" group-title="衛視",康巴卫视
-https://p.iptv200.com/v/cqyx.php?token=SYAH6lDuOFEw0nG%2BhlN%2BO0Fy&id=kbws
-#EXTINF:-1 tvg-id="ws.36" tvg-name="大湾区卫视" group-title="衛視",大湾区卫视
-https://p.iptv200.com/v/migu8.php?token=BthQm2xJTS5IVd9kSgeP27r%2F&id=dwqws
+https://p.iptv200.com/v/cqyx.php?token=9n3yJviiFELe5oQ6MTm6Z6ob&id=nmws
 #EXTINF:-1 tvg-id="ws.34" tvg-name="延边卫视" group-title="衛視",延边卫视
-https://p.iptv200.com/v/cqyx.php?token=w3gt7SMviUM7sIyESey8o%2Bw1&id=ybws
-#EXTINF:-1 tvg-id="ws.32" tvg-name="西藏卫视" group-title="衛視",西藏卫视
-https://p.iptv200.com/v/cqyx.php?token=lC3a14t%2FEviJlIvIDWD5qtJS&id=xzws
+https://p.iptv200.com/v/cqyx.php?token=9C%2FvtPzrzkBSe8i6snZHiS3S&id=ybws
 #EXTINF:-1 tvg-id="ws.30" tvg-name="兵团卫视" group-title="衛視",兵团卫视
-https://p.iptv200.com/v/cqyx.php?token=JbyjbtXIrJwgriH6zqUAFOo%2B&id=btws
+https://p.iptv200.com/v/cqyx.php?token=YxsDK3IhFOrrU6uDIi90I3lN&id=btws
 #EXTINF:-1 tvg-id="ws.31" tvg-name="新疆卫视" group-title="衛視",新疆卫视
-https://t2.iptv200.com/live/xjws.m3u8?sign=1796099571-8beff14fb46ad2acd38373677452e339
-#EXTINF:-1 tvg-id="ws.37" tvg-name="广东珠江频道" group-title="衛視",广东珠江频道
-https://t62.iptv200.com:8443/live/gdzj.flv?sign=1796099571-ec26f1353f70772fd36587d55b20a986
+https://t2.iptv200.com/live/xjws.m3u8?sign=1796215955-9c28ec43a9bf071a55007dee246fc0b5
 #EXTINF:-1 tvg-id="ws.33" tvg-name="宁夏卫视" group-title="衛視",宁夏卫视
-https://t1.iptv200.com/live/nxws.m3u8?sign=1796099571-011e38b043d5e3b738ed8e2a01a3fc0b
+https://t1.iptv200.com/live/nxws.m3u8?sign=1796215955-5053ffa2e188fc014d38f52b9b2581d0
+#EXTINF:-1 tvg-id="ws.37" tvg-name="广东珠江频道" group-title="衛視",广东珠江频道
+https://t24.iptv200.com:8443/live/gdzj.flv?sign=1796215956-c7dc0e1f7b8ac75295107d14adc71830
+#EXTINF:-1 tvg-id="ws.28" tvg-name="山西卫视" group-title="衛視",山西卫视
+https://t2.iptv200.com/live/sxiws.m3u8?sign=1796215956-675ec58c5bcaf1f0fc88e4cfb3fcc907
+#EXTINF:-1 tvg-id="ws.36" tvg-name="大湾区卫视" group-title="衛視",大湾区卫视
+https://p.iptv200.com/v/migu8.php?token=ahWdq1EZJuYCM7sUwEfaDYHt&id=dwqws
+#EXTINF:-1 tvg-id="ws.32" tvg-name="西藏卫视" group-title="衛視",西藏卫视
+https://p.iptv200.com/v/cqyx.php?token=8LgVEfG9P%2B9JOt5pBDwsiSqH&id=xzws
+#EXTINF:-1 tvg-id="ws.35" tvg-name="康巴卫视" group-title="衛視",康巴卫视
+https://p.iptv200.com/v/cqyx.php?token=9GP5LFksVEaWgNk3aOCDPO%2Bj&id=kbws
 #EXTINF:-1 tvg-id="ws.38" tvg-name="厦门卫视" group-title="衛視",厦门卫视
-https://p.iptv200.com/v/cqyx.php?token=uR%2FKBLeWXRLxZWVaoE4QjbiJ&id=xmws
-#EXTINF:-1 tvg-id="ws.39" tvg-name="安多卫视" group-title="衛視",安多卫视
-https://p.iptv200.com/v/cqyx.php?token=iEdJI7h%2FonM8WpIqMQDXDThM&id=adws
+https://p.iptv200.com/v/cqyx.php?token=1Q1YrtRkgR2GHqzVze%2BhmEFv&id=xmws
 #EXTINF:-1 tvg-id="ws.40" tvg-name="农林卫视" group-title="衛視",农林卫视
-https://p.iptv200.com/v/cqyx.php?token=l7jdSH0ZKWXnP60EKVe%2Bn7Br&id=nlws
+https://p.iptv200.com/v/cqyx.php?token=OSgNC42S0KJjA%2Bji4ZdAPAAh&id=nlws
 #EXTINF:-1 tvg-id="ws.41" tvg-name="三沙卫视" group-title="衛視",三沙卫视
-https://p.iptv200.com/v/cqyx.php?token=1TLq05JqD3uyDSp7bgx85B3h&id=ssws
+https://p.iptv200.com/v/cqyx.php?token=fQgTSM923PjQ7WojBvuLpJLl&id=ssws
 #EXTINF:-1 tvg-id="gt.2" tvg-name="凤凰卫视资讯台" group-title="港澳台",凤凰卫视资讯台
-https://t1.iptv200.com:8443/live/fhzx.flv?sign=1796099572-eb7223e8eb3c95ae3daa14f2ba54dd8f
-#EXTINF:-1 tvg-id="gt.1" tvg-name="凤凰卫视中文台" group-title="港澳台",凤凰卫视中文台
-https://t62.iptv200.com:8443/live/fhzw.flv?sign=1796099572-48afe2334c1fdd2765a4e39a4b8d25d4
+https://t39.iptv200.com:8443/live/fhzx.flv?sign=1796215958-d9959e519deb8bba7d3be8d774dff0b4
 #EXTINF:-1 tvg-id="gt.3" tvg-name="凤凰卫视香港台" group-title="港澳台",凤凰卫视香港台
-https://t1.iptv200.com:8443/live/fhxg.flv?sign=1796099572-5a82b291316b78903bd07a9258aefa9d
-#EXTINF:-1 tvg-id="gt.12" tvg-name="香港有线18台" group-title="港澳台",香港有线18台
-https://t2.iptv200.com:8443/live/hk603.flv?sign=1796099572-aeb9b05da0646caa145c65be929c41bb
+https://t1.iptv200.com:8443/live/fhxg.flv?sign=1796215958-87d493f27e01200b558ef705a28613fb
+#EXTINF:-1 tvg-id="gt.1" tvg-name="凤凰卫视中文台" group-title="港澳台",凤凰卫视中文台
+https://t42.iptv200.com:8443/live/fhzw.flv?sign=1796215958-08ddd1626b4e01690e43a8890ea6a17f
+#EXTINF:-1 tvg-id="ws.39" tvg-name="安多卫视" group-title="衛視",安多卫视
+https://p.iptv200.com/v/cqyx.php?token=vSl2MlnrIRuvuK%2F121uRGjm%2B&id=adws
 #EXTINF:-1 tvg-id="gt.8" tvg-name="TVB Plus" group-title="港澳台",TVB Plus
-https://t11.iptv200.com:8443/live/j2.flv?sign=1796099573-72f347c5a20e7563ca00a4d3f9cedc56
-#EXTINF:-1 tvg-id="gt.6" tvg-name="TVB无线新闻台" group-title="港澳台",TVB无线新闻台
-https://t40.iptv200.com:8443/live/inews.flv?sign=1796099573-e5cfe49cf9207a49c4ec419d0fdc7552
-#EXTINF:-1 tvg-id="gt.9" tvg-name="TVB明珠台" group-title="港澳台",TVB明珠台
-https://t30.iptv200.com:8443/live/tvbp.flv?sign=1796099573-eae322eb7f2987fceae7de9d1380d212
-#EXTINF:-1 tvg-id="gt.11" tvg-name="香港有线新闻台" group-title="港澳台",香港有线新闻台
-https://t45.iptv200.com:8443/live/hoy78.flv?sign=1796099573-882a6673b67ba2dca96d2b32890c8c4f
+https://s15.iptv200.com:8443/live/j2.flv?sign=1796215961-bd0332d6c63cb45faae0cb9c0e2c63f5
 #EXTINF:-1 tvg-id="gt.5" tvg-name="TVB翡翠台" group-title="港澳台",TVB翡翠台
-https://t51.iptv200.com:8443/live/tvbfc.flv?sign=1796099573-3629b0b8ae503e5c8d46e4472b6008f5
-#EXTINF:-1 tvg-id="gt.13" tvg-name="香港有线18台(备)" group-title="港澳台",香港有线18台(备)
-https://t2.iptv200.com:8443/live/hk021.flv?sign=1796099573-8da2eb8cf950875041f4885f7a704bce
+https://t3.iptv200.com:8443/live/tvbfc.flv?sign=1796215961-b5322356b664bde0cc13473b3fc3c8a4
+#EXTINF:-1 tvg-id="gt.9" tvg-name="TVB明珠台" group-title="港澳台",TVB明珠台
+https://t1.iptv200.com:8443/live/tvbp.flv?sign=1796215962-55fa432cbee972e415819b9c94ccf52e
+#EXTINF:-1 tvg-id="gt.11" tvg-name="香港有线新闻台" group-title="港澳台",香港有线新闻台
+https://t3.iptv200.com:8443/live/hoy78.flv?sign=1796215962-97923e551651f1a8184f74f2e0d0edd4
+#EXTINF:-1 tvg-id="gt.12" tvg-name="香港有线18台" group-title="港澳台",香港有线18台
+https://t40.iptv200.com:8443/live/hk603.flv?sign=1796215962-9d1eac0ccda53f14f8a4b39e0dd33fb0
+#EXTINF:-1 tvg-id="gt.6" tvg-name="TVB无线新闻台" group-title="港澳台",TVB无线新闻台
+https://t11.iptv200.com:8443/live/inews.flv?sign=1796215962-0c5c6c7400bb8bb8ec26a158bc31849c
 #EXTINF:-1 tvg-id="gt.17" tvg-name="NOW新闻台" group-title="港澳台",NOW新闻台
-https://t44.iptv200.com:8443/live/nowxw.flv?sign=1796099573-f8608735ea4cf60d791c49280b59061b
+https://t5.iptv200.com:8443/live/nowxw.flv?sign=1796215962-f59cf04bf8b52c9c554cc8a3eb966038
 #EXTINF:-1 tvg-id="gt.18" tvg-name="NOW财经台" group-title="港澳台",NOW财经台
-https://t2.iptv200.com:8443/live/nowcj.flv?sign=1796099573-5d08dfee2568a95498cdcf89781b6e0a
+https://t1.iptv200.com:8443/live/nowcj.flv?sign=1796215962-9ae68a5ff41874869e5c5ed023769c29
+#EXTINF:-1 tvg-id="gt.13" tvg-name="香港有线18台(备)" group-title="港澳台",香港有线18台(备)
+https://t45.iptv200.com:8443/live/hk021.flv?sign=1796215962-be335482ed59ed7249ab9c3919bf3c69
 #EXTINF:-1 tvg-id="gt.22" tvg-name="HOY国际财经台" group-title="港澳台",HOY国际财经台
-https://t3.iptv200.com:8443/live/hoy76.flv?sign=1796099574-c3d2a6e48bc9ea083ab76222f0bbbdca
+https://t2.iptv200.com:8443/live/hoy76.flv?sign=1796215962-d9137497b85d8f330f53263c712b74f2
 #EXTINF:-1 tvg-id="gt.26" tvg-name="港台电视31" group-title="港澳台",港台电视31
-https://t40.iptv200.com:8443/live/rthk31.flv?sign=1796099574-2ef6334f25a018f48b69b1a34fb15b0c
+https://t1.iptv200.com:8443/live/rthk31.flv?sign=1796215962-edb51c6ecb6eaca29adf1085581ba4ea
 #EXTINF:-1 tvg-id="gt.20" tvg-name="ViuTV6" group-title="港澳台",ViuTV6
-https://t14.iptv200.com:8443/live/viutv6.flv?sign=1796099574-176be2640b8b3b03424b372aa1450c58
+https://t30.iptv200.com:8443/live/viutv6.flv?sign=1796215962-9368b2ea2e2d009c8eeff377af2b45db
 #EXTINF:-1 tvg-id="gt.19" tvg-name="ViuTV" group-title="港澳台",ViuTV
-https://t1.iptv200.com:8443/live/viutv.flv?sign=1796099574-76a4d75e927dc2eb83be0d102465a9f8
+https://t10.iptv200.com:8443/live/viutv.flv?sign=1796215963-795bf571890f82713fa6c565b392a645
+#EXTINF:-1 tvg-id="gt.27" tvg-name="港台电视32" group-title="港澳台",港台电视32
+https://t23.iptv200.com:8443/live/rthk32.flv?sign=1796215963-d9241248cee58ad4f328244e51cdf063
 #EXTINF:-1 tvg-id="gt.30" tvg-name="香港卫视HKS" group-title="港澳台",香港卫视HKS
 http://zhibo.hkstv.tv/livestream/mutfysrq/playlist.m3u8
 #EXTINF:-1 tvg-id="gt.23" tvg-name="HOY资讯台" group-title="港澳台",HOY资讯台
-https://t11.iptv200.com:8443/live/hoy78.flv?sign=1796099574-67ad54f33cf319723307fb5d8042f6df
+https://t51.iptv200.com:8443/live/hoy78.flv?sign=1796215963-c065811c0b54a1279aff04d1c407bff7
 #EXTINF:-1 tvg-id="gt.35" tvg-name="澳门莲花" group-title="港澳台",澳门莲花
-https://p.iptv200.com/v/lotustv.php?token=PvccoC7XdtHs5CW7JSiIfrqO&
-#EXTINF:-1 tvg-id="gt.27" tvg-name="港台电视32" group-title="港澳台",港台电视32
-https://t2.iptv200.com:8443/live/rthk32.flv?sign=1796099574-21e9be44edf6731fe9a330099d647bcf
+https://p.iptv200.com/v/lotustv.php?token=gCzc8VTzljQVr9aEFp808HX5&
 #EXTINF:-1 tvg-id="gt.36" tvg-name="澳門卫视" group-title="港澳台",澳門卫视
 http://61.244.22.5/ch3/ch3.live/chunklist_w1228316132.m3u8
-#EXTINF:-1 tvg-id="gt.37" tvg-name="澳视资讯" group-title="港澳台",澳视资讯
-http://61.244.22.5/ch5/info_ch5.live/chunklist_w1027178327.m3u8
 #EXTINF:-1 tvg-id="gt.24" tvg-name="HOY TV" group-title="港澳台",HOY TV
-https://t2.iptv200.com:8443/live/hoy77.flv?sign=1796099574-d986e1078f9d53724ce6444bfea23e13
-#EXTINF:-1 tvg-id="gt.38" tvg-name="澳視澳門" group-title="港澳台",澳視澳門
-http://61.244.22.5/ch1/ch1.live/chunklist_w280637493.m3u8
+https://t2.iptv200.com:8443/live/hoy77.flv?sign=1796215963-3ec897762c4982aa2840fe925b9bc870
 #EXTINF:-1 tvg-id="gt.39" tvg-name="澳門Macau" group-title="港澳台",澳門Macau
 http://61.244.22.5/ch2/ch2.live/chunklist_w1632175875.m3u8
+#EXTINF:-1 tvg-id="gt.37" tvg-name="澳视资讯" group-title="港澳台",澳视资讯
+http://61.244.22.5/ch5/info_ch5.live/chunklist_w1027178327.m3u8
+#EXTINF:-1 tvg-id="gt.38" tvg-name="澳視澳門" group-title="港澳台",澳視澳門
+http://61.244.22.5/ch1/ch1.live/chunklist_w280637493.m3u8
 #EXTINF:-1 tvg-id="gt.40" tvg-name="澳视综艺" group-title="港澳台",澳视综艺
 http://61.244.22.5/ch6/_definst_/hd_ch6.live/chunklist_w1850182377.m3u8
 #EXTINF:-1 tvg-id="gt.41" tvg-name="澳亚卫视" group-title="港澳台",澳亚卫视
 https://live.mastvnet.com/lsdream/lY44pmm/2000/live.m3u8
-#EXTINF:-1 tvg-id="gt.44" tvg-name="东森新闻台" group-title="港澳台",东森新闻台
-https://t41.iptv200.com:8443/live/dsxw.flv?sign=1796099575-5e3c8b509d8018145f921ac8c65aaa46
 #EXTINF:-1 tvg-id="gt.43" tvg-name="中天新闻台" group-title="港澳台",中天新闻台
-https://t57.iptv200.com:8443/live/ztxw.flv?sign=1796099575-c7d77ed63ee2465ef073187d372449aa
-#EXTINF:-1 tvg-id="gt.45" tvg-name="东森财经新闻台" group-title="港澳台",东森财经新闻台
-https://t2.iptv200.com:8443/live/dscjxw.flv?sign=1796099575-5d97275e93d0bd6ff042dfdad5ad8138
+https://t62.iptv200.com:8443/live/ztxw.flv?sign=1796215964-1e5f30db594fc99d1adcaceb2b7835ca
+#EXTINF:-1 tvg-id="gt.44" tvg-name="东森新闻台" group-title="港澳台",东森新闻台
+https://t24.iptv200.com:8443/live/dsxw.flv?sign=1796215964-ea1afdd314b6d7d8e2665b270152fccd
 #EXTINF:-1 tvg-id="gt.46" tvg-name="中视新闻台" group-title="港澳台",中视新闻台
-https://t41.iptv200.com:8443/live/zsxw.flv?sign=1796099575-272a0eff1dd6789159baaf9d11408e6e
-#EXTINF:-1 tvg-id="gt.48" tvg-name="三立新闻台" group-title="港澳台",三立新闻台
-https://t44.iptv200.com:8443/live/slxw.flv?sign=1796099575-be82b091df03bda68c22921623fd521f
+https://t14.iptv200.com:8443/live/zsxw.flv?sign=1796215964-46a5674ecfbcb6d8510ee53baf7044e7
+#EXTINF:-1 tvg-id="gt.45" tvg-name="东森财经新闻台" group-title="港澳台",东森财经新闻台
+https://t2.iptv200.com:8443/live/dscjxw.flv?sign=1796215964-945f1cc754ded92e42a39ee45b159808
 #EXTINF:-1 tvg-id="gt.47" tvg-name="台视新闻台" group-title="港澳台",台视新闻台
-https://t30.iptv200.com:8443/live/tsxw.flv?sign=1796099575-d01a037563feb87390faa5ca078b9270
-#EXTINF:-1 tvg-id="gt.50" tvg-name="民视新闻台" group-title="港澳台",民视新闻台
-https://t10.iptv200.com:8443/live/msxw.flv?sign=1796099575-a87c9a848afbd788d85c84fe81629e87
+https://t1.iptv200.com:8443/live/tsxw.flv?sign=1796215964-5f3dfe2384bfa7c266dc3e48690ee7cc
+#EXTINF:-1 tvg-id="gt.48" tvg-name="三立新闻台" group-title="港澳台",三立新闻台
+https://t41.iptv200.com:8443/live/slxw.flv?sign=1796215964-0225dec75fcbd60f032bac57c25ebd3e
 #EXTINF:-1 tvg-id="gt.49" tvg-name="非凡新闻" group-title="港澳台",非凡新闻
-https://t2.iptv200.com:8443/live/tv581.flv?sign=1796099575-d5465a04cc4508f2afedf5028f144cae
+https://t3.iptv200.com:8443/live/tv581.flv?sign=1796215964-a38ee49a1a9fe9b467977c0bb31b0c5f
+#EXTINF:-1 tvg-id="gt.50" tvg-name="民视新闻台" group-title="港澳台",民视新闻台
+https://t41.iptv200.com:8443/live/msxw.flv?sign=1796215964-79368a955bcc0e9d1a19c6f53d20fb6a
 #EXTINF:-1 tvg-id="gt.51" tvg-name="华视新闻台" group-title="港澳台",华视新闻台
-https://t1.iptv200.com:8443/live/hsxw.flv?sign=1796099575-53bfe62b58e45b05f7e2e5c5694e48dd
+https://t10.iptv200.com:8443/live/hsxw.flv?sign=1796215964-7b7ce9e85faa3505d0f50ddb1940f263
 #EXTINF:-1 tvg-id="gt.52" tvg-name="镜电视新闻台" group-title="港澳台",镜电视新闻台
-https://t11.iptv200.com:8443/live/mnews.flv?sign=1796099575-f128e7e835826fe34f4e9dc7448eafe2
+https://t14.iptv200.com:8443/live/mnews.flv?sign=1796215964-c0314fed51e406e2df78715cb63ad339
 #EXTINF:-1 tvg-id="gt.53" tvg-name="寰宇新闻台" group-title="港澳台",寰宇新闻台
-https://t1.iptv200.com:8443/live/hyxw.flv?sign=1796099575-91e300990aecadecee683be36916023a
+https://t2.iptv200.com:8443/live/hyxw.flv?sign=1796215964-de71ebb9149c9f3b144b1048f3bcfe3f
 #EXTINF:-1 tvg-id="gt.54" tvg-name="寰宇新闻台湾台" group-title="港澳台",寰宇新闻台湾台
-https://t39.iptv200.com:8443/live/hyxwtw.flv?sign=1796099576-f6c3f3ba6d58afe142646b90f25623e9
-#EXTINF:-1 tvg-id="gt.56" tvg-name="TVBS HD" group-title="港澳台",TVBS HD
-https://t45.iptv200.com:8443/live/tvbs.flv?sign=1796099576-7fc30e06a6bda9c04b46b6d97ce30896
+https://t1.iptv200.com:8443/live/hyxwtw.flv?sign=1796215964-17a82e92765b6e78e90219cfb1360772
 #EXTINF:-1 tvg-id="gt.55" tvg-name="TVBS新闻台" group-title="港澳台",TVBS新闻台
-https://t3.iptv200.com:8443/live/tvbsxw.flv?sign=1796099576-bc722d24b1614446c310de2900d82f43
+https://t3.iptv200.com:8443/live/tvbsxw.flv?sign=1796215964-6f947b99ebad7363a49cfbe3fca5a079
 #EXTINF:-1 tvg-id="gt.60" tvg-name="中视HD" group-title="港澳台",中视HD
-https://t46.iptv200.com:8443/live/tv091.flv?sign=1796099576-b460c888c238dc715f6203165d248041
+https://t45.iptv200.com:8443/live/tv091.flv?sign=1796215964-7934ddabbbc9e93875c8d3808636d973
+#EXTINF:-1 tvg-id="gt.56" tvg-name="TVBS HD" group-title="港澳台",TVBS HD
+https://t5.iptv200.com:8443/live/tvbs.flv?sign=1796215964-7e39c3a91252de6fd4ba960e53051558
 #EXTINF:-1 tvg-id="gt.61" tvg-name="台视HD" group-title="港澳台",台视HD
-https://t47.iptv200.com:8443/live/tv071.flv?sign=1796099576-1da32e88472cfc82f39b869b4002e773
+https://t45.iptv200.com:8443/live/tv071.flv?sign=1796215964-bd18a4ea77c4e95780e0cce6e236e187
 #EXTINF:-1 tvg-id="gt.62" tvg-name="民视HD" group-title="港澳台",民视HD
-https://t45.iptv200.com:8443/live/tv051.flv?sign=1796099576-c616c5bf17a135fd239e4355082bda0a
+https://t2.iptv200.com:8443/live/tv051.flv?sign=1796215965-8cf9b3835eaac1216158e6bc8d9cbb69
 #EXTINF:-1 tvg-id="gt.63" tvg-name="华视HD" group-title="港澳台",华视HD
-https://t2.iptv200.com:8443/live/tv111.flv?sign=1796099576-07f7ff715f7a1554901805122a3c4785
+https://t1.iptv200.com:8443/live/tv111.flv?sign=1796215965-72e979c394b55e49a29d39c16b9408f4
 #EXTINF:-1 tvg-id="gt.73" tvg-name="緯來體育台" group-title="港澳台",緯來體育台
-https://t5.iptv200.com:8443/live/wlty.flv?sign=1796099576-f5ef336bbc27fe7ff63ab113d5c035c7
-#EXTINF:-1 tvg-id="gt.74" tvg-name="纬来日本台" group-title="港澳台",纬来日本台
-https://t2.iptv200.com:8443/live/tv771.flv?sign=1796099576-98253e27c7c1e5acbfff1c47aa310220
+https://t5.iptv200.com:8443/live/wlty.flv?sign=1796215965-88b9990c0f333b8aeb0226b3a3c69037
 #EXTINF:-1 tvg-id="gt.75" tvg-name="纬来育乐台" group-title="港澳台",纬来育乐台
-https://t2.iptv200.com:8443/live/tv701.flv?sign=1796099576-5e3b5dfa21dc1f53246dc234c2cf040f
+https://t2.iptv200.com:8443/live/tv701.flv?sign=1796215965-ae3fa4013ce0606847d3d5832b2faae1
+#EXTINF:-1 tvg-id="gt.74" tvg-name="纬来日本台" group-title="港澳台",纬来日本台
+https://t2.iptv200.com:8443/live/tv771.flv?sign=1796215965-b9676f112f3db6a3039fda4e42e949bf
 #EXTINF:-1 tvg-id="gt.76" tvg-name="ELEVEN 1（DAZN 1）" group-title="港澳台",ELEVEN 1（DAZN 1）
-https://t46.iptv200.com:8443/live/tv731.flv?sign=1796099576-6f3143cd83a2fd235e234f6b23b6b900
+https://t1.iptv200.com:8443/live/tv731.flv?sign=1796215965-1aa4cd88a131f22c459a67918c447ce9
 #EXTINF:-1 tvg-id="gt.77" tvg-name="ELEVEN 2（DAZN 2）" group-title="港澳台",ELEVEN 2（DAZN 2）
-https://t3.iptv200.com:8443/live/tv741.flv?sign=1796099576-8c841b8d8c27d2e5423d84dccc4e0876
+https://t45.iptv200.com:8443/live/tv741.flv?sign=1796215965-523f1ee9bb0ddce69a3d6337b7807e38
 #EXTINF:-1 tvg-id="gt.79" tvg-name="爱尔达体育1台" group-title="港澳台",爱尔达体育1台
-https://t44.iptv200.com:8443/live/eltasport1.flv?sign=1796099576-de5f240c4677d2a07f830b351cba9707
+https://t45.iptv200.com:8443/live/eltasport1.flv?sign=1796215965-ed477094d136d0c379d9231025ee0e7c
 #EXTINF:-1 tvg-id="gt.80" tvg-name="爱尔达体育2台" group-title="港澳台",爱尔达体育2台
-https://t44.iptv200.com:8443/live/eltasport2.flv?sign=1796099577-a02243eaed4a7b673448f7e87d4de94a
+https://t2.iptv200.com:8443/live/eltasport2.flv?sign=1796215965-2709ea8188ff51ea7ee9633faf6397b2
